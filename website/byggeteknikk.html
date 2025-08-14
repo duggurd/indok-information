@@ -30,89 +30,308 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <tr>
-                                <td class="course-code">TBA100</td>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBA100</td>
                                 <td class="course-name">Bygningshistorie</td>
                                 <td class="course-points">5</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tba100" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBA110</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Studentene skal ha en oversikt over hovedtrekkene i europeisk byggeskikk, arkitekturhistorie og kulturminnevernets organisering og virkemidler. De skal kunne beskrive ulike arkitektoniske tidsepoker, tidsfeste dem og beskrive og tidsfeste typiske bygningstyper og bebyggelsesmønstre. Studentene skal kjenne hovedtrekkene i utviklingen av byggetradisjon og blant annet kjenne til ulike utviklingstrekk for bruksbygninger, regionale forskjeller og de bakenforliggende samfunnsendringene.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger. Undervisning m/lærer og valgfri bygningshistorisk ekskursjon.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Deltagelse på alle forelesninger og utferder.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBA110</td>
                                 <td class="course-name">Frihåndstegning</td>
                                 <td class="course-points">5</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tba110" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBA150</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Lære tegne- og skisseteknikk med tanke på å nytte tegning som middel til å forklare ideer og meninger.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Teori i form av forelesninger som gir grunnlag for gjennomføring av daglige øvingsoppgaver.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBA150</td>
                                 <td class="course-name">Bygningsanalyse</td>
                                 <td class="course-points">5</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tba150" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBA215</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Kunne se og forstå sammenhengen mellom arkitektur, konstruksjon og inneklimatiltak og andre tekniske installasjoner. Kunne kjenne igjen ulike typer bæresystemer og prinsipper. Lære å bruke bygde prosjekter som kilde for læring.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger. Bruk av skissebok. Lokale befaringer felles og i mindre grupper. Øvinger.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBA215</td>
                                 <td class="course-name">Strukturell analyse</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">ENGELSK</td>
+                                <td class="course-language language-engelsk">ENGELSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tba215" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">ARK100</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Kandidaten skal ha kunnskap om:- Sentrale mekaniske størrelser som kraft og moment- Bakgrunnen for og bruk av likevektsligningene- Oppførsel til typiske komponenter som stav, bjelke og tau/kabel- Utregning av arealsenter og andre relevante tverrsnittsparametre- Definisjon av spenning, tøyning, elastisitet og tverrkontraksjon- Grunnleggende antagelser i lineær bjelketeori- Forskjellen mellom statisk bestemte og ubestemte konstruksjoner-Bakgrunn og bruk av enhetslastmetoden- Bestemmelse av elastisk nedbøyning av bjelker ved bruk av dobbeltintegral og to sentrale geometriske metoder, arealmoment og konjugert bjelkemetoden.- Forståelse av anvendelse av energimetoder for å løse problemer knyttet til stigning og nedbøyning.- Bruk av krafts- eller fleksibilitetsmetoden til å analysere statistiske ubestemte rammer, bjelker og fagverk.- Forståelse av grunnleggende ideer for analyse strukturer og bruk av forskyvningsmetoden.- Forståelse av applikasjon av helningsnedbøyning og moment distribusjonsmetoden for å analysere bjelker og fagverk dannet av ikke-prismatisk ledd.-Bruk av grunnleggende elementer av stivhetsmetoden for strukturell analyse.- Kunnskap om bruk av programvarer i konstruksjonsteknikk- Definisjon av skjærspenning, skjærtøyning og skjærmodul- Kilde for og fordeling av skjærspenninger i bjelker
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Stoffet presenteres i forelesninger, støttet av kurskompendier og utdelt skriftlig materiale. Noen av øvingsoppgavene utføres som gruppearbeid med etterfølgende presentasjon. En god del tid nyttes til å bli kjent med grunnlaget for, og gi aktuell trening i å løse konstruksjonsoppgaver ved bruk av FEM-programvare.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Obligatoriske innleveringer underveis i semesteret.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> FYS110, TBM120 (eller tilsvarende forkunnskaper).
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="A">ARK100</td>
                                 <td class="course-name">Arkitektur og bærekraft I</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ark100" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">BUS210</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Studentene skal ha en grunnleggende forståelse for fremgangsmåten ved planlegging og utforming av enkle bygninger. Studentene skal ha grunnleggende kunnskap om konsepsjonell tenking og arkitektonisk formidling, som modellbygging, tegningsgrafikk og muntlig fremstilling.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger, workshops og veiledet øving. Det gis mulighet å delta i studietur.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Obligatoriske innleveringsoppgaver.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="B">BUS210</td>
                                 <td class="course-name">Økonomi- og virksomhetsstyring</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/bus210" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">BUS220</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Kunnskap:Kandidaten:har forståelse for økonomistyringens strategiske betydning og dens sentrale rolle i bedriftsøkonomisk styring.har kunnskap om kostnadsteori, kalkulasjonsmetoder (inkludert ABC-kalkyler) og hvordan disse brukes i beslutningsrelevante analyser på kort og lang sikt.har innsikt i ulike metoder for prissetting, inkludert internprising, samt hvordan disse påvirker økonomiske beslutninger.Ferdigheter:Kandidaten:kan anvende kostnadsfordelingsmetoder og budsjetteringsmodeller for økonomisk planlegging, oppfølging og kontroll.kan vurdere og anvende finansielle og ikke-finansielle prestasjonsmål for å analysere virksomhetens effektivitet.kan utvikle og benytte regnearkmodeller for økonomiske beregninger, inkludert finansiell modellering.Generell kompetanse:Kandidaten:kan reflektere kritisk over økonomistyringsverktøy og deres anvendelse i beslutningsprosesser.kan kommunisere økonomistyringsrelaterte problemstillinger både til økonomer og andre interessenter på en faglig og presis måte.kan anvende økonomistyringsprinsipper i praktiske case for å skille mellom vesentlig og mindre viktig informasjon i beslutningssituasjoner.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger, øvinger og tett oppfølging av arbeidskrav. I noen grad case-basert læring.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Det vil bli gitt minimum fem obligatoriske innleveringsoppgaver, hvorav minst fire må være godkjent for å kunne gjennomføre eksamen. Obligatorisk aktivtet må gjennomføres på nytt ved gjentak av emnet.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="B">BUS220</td>
                                 <td class="course-name">Finansiering og investering</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/bus220" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">IND220</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Etter endt emne skal studenten ha følgende læringsutbytte, inndelt i kunnskaper, ferdigheter og generell kompetanse: Kunnskap Studenten:har bred kunnskap om sentrale teorier, modeller og metoder innen finans, inkludert nåverdimetoden, porteføljeteori og kapitalverdimodellen (CAPM).har kunnskap om prinsipper for prising av finansielle aktiva som aksjer, obligasjoner og derivater, samt metoder for kapitalbudsjettering og prosjektanalyse.kjenner til betydningen av kontantstrømmer, diskonteringsrente, kapitalkostnad (inkludert WACC), og ulike beslutningskriterier for investeringer.har kunnskap om finansiell struktur, dividendepolitikk, markedseffisiens og sentrale etiske problemstillinger i finans.kan oppdatere sin kunnskap innenfor finansfagets kjerneområder. Ferdigheter  Studenten:kan anvende finansmatematiske prinsipper og nåverdimetoden til å analysere og vurdere investeringsprosjekter og finansielle aktiva.kan anvende porteføljeteori og kapitalverdimodellen til å vurdere risiko og avkastning, samt beregne betaverdier og gjennomsnittlig kapitalkostnad (WACC).kan budsjettere kontantstrømmer for investeringsanalyser og anvende ulike beslutningskriterier for investeringer.kan reflektere over bedriftens finansieringsvalg (gjeld vs. egenkapital), dividendepolitikk, og prising av derivater som opsjoner.kan finne, vurdere og henvise til relevant fagstoff og anvende dette i analyser av finansielle problemstillinger. Generell kompetanse Studenten:har innsikt i finansfagets rolle i verdiskaping og økonomisk beslutningstaking, inkludert relevante etiske problemstillinger.kan planlegge og gjennomføre finansielle analyser og investeringsvurderinger, både selvstendig og som del av et team.kan formidle sentralt fagstoff, analyser og konklusjoner innen finans både skriftlig og muntlig.kan utveksle synspunkter og erfaringer med andre med bakgrunn innenfor fagområdet og gjennom dette bidra til utvikling av god praksis.kjenner til nytenking og innovasjonsprosesser relatert til finansielle instrumenter og markeder.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger, Øvingsoppgaver. Gruppearbeid.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Studentene vil i løpet av kurset måtte levere et antall innleveringsoppgaver. I slutten av semesteret skal disse oppgavene settes sammen til en semesteroppgave.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="I">IND220</td>
                                 <td class="course-name">Innovasjonsbedrift</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ind220" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">IND230</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Studentene skal etter gjennomgått emne kjenne til og kunne ta i bruk prosessverktøy for idégenerering, forretningsmodellering og samarbeid/teamutvikling, samt gjennomføre forventningsavklaringer opp marked, samarbeidspartnere, finansieringskilder. Kunnskap om gjennomføring av markedsanalyser, og praktisk markedsføring/salg av et produkt eller tjeneste er også viktig. Studentene skal kjenne til lover og regler for start, drift og avvikling av et selskap, samt kunne utarbeide budsjetter og utøve god økonomistyring.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Kurset legges opp med en kombinasjon av forelesninger og erfaringsbasert gruppearbeid/veiledning. Studentene vil bli fulgt opp av mentorer som er enten interne eller fra næringslivet. Det vil legges opp til og forventes at studentene deltar og presenterer på lokale og regionale arenaer
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Bedriftene skal registreres i Ungt Entreprenørskap og Enhetsregisteret i Brønnøysund, samt delta på Venture Cup, NMBU mesterskapet i studentbedrift, eventuelt andre arrangement. Studentene skal delta på et kickoff arrangement i begynnelsen på semesteret. To veiledninger i måneden gjennom hele kurset er obligatorisk.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="I">IND230</td>
                                 <td class="course-name">Kvalitetsstyring</td>
                                 <td class="course-points">5</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ind230" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">IND250</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Læringsutbytte: Når emnet er gjennomgått skal studentene kjenne til standarder for kvalitetssikring og kvalitetsarbeide og til hovedprinsippene bak kvalitetsstyring og system kontroll, samt kunne bruke teknikker, data og metoder innen kvalitetsstyring, kvalitetsforbedring
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Undervisningen i emnet blir gjennomført som en kombinasjon av forelesninger, faglige diskusjoner, laboratorium øvelser, og semesteroppgave med hjemmearbeid.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Obligatorisk innleveringer, som vurderes godkjent/ikke godkjent. Oppmøte forventes.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="I">IND250</td>
                                 <td class="course-name">Produksjonslogistikk og distribusjon</td>
                                 <td class="course-points">5</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ind250" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">IND320</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Inneha grunnkunnskap om produksjonslogistikk og distribusjon i et moderne samfunn.Ha forståelse om og kunne anvende relevante modeller, metoder og analyseteknikker.Ha innsikt og forståelse for bruk av digital teknologi, autonome systemer og smart beslutningsstøtte.Evne til å kunne anvende tilegnet kunnskap til å utvikle helhetlige løsninger innen produksjonslogistikk og distribusjon.Evne å omforme teorier til praktisk anvendelse basert på velbegrunnede valg av relevante alternative løsninger.Vurdere analyseverktøy, metoder, tekniske modeller og løsninger selvstendig og kritisk.Evne til å vurdere hvordan teknologisk utvikling gir nye muligheter i drift og forretningsutvikling.Forstå logistikkens rolle i et helhetlig samfunnsperspektiv med fokus på bærekraft og muligheter i digitalisering.Kunne formidle og kommunisere logistikkfaglige problemstillinger og løsninger.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger med innebygde caseSeminaropplegg basert på reelle industricase, med analyse og utarbeidelse av løsningsforslag og presentasjon i plenumSimuleringsmodeller
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Delinnleveringer til semesteroppgave og deltakelse på laboratorium øvelser.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> IND210
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="I">IND320</td>
                                 <td class="course-name">Data til beslutning</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">ENGELSK</td>
+                                <td class="course-language language-engelsk">ENGELSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ind320" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">ECN210</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Høyere grads nivå
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> KunnskapTeoretiske aspekter som databasespørringer, APIer, algoritmer, osv. vil bli belyst der det er behov mens praktiske problemer er hovedtema.FerdigheterStudenten vil lære å planlegge, implementere og teste et system for datafangst, databearbeiding og tilgjengeliggjøring for sluttbruker. Hun vil lære om aktuelle datatyper, datakvalitet, samt å ta i bruk verktøy som trengs for å gi støtte til beslutninger og forbedret automatisering.Generell kompetanseVed bruk av obligatorisk oppgaver som bygger på hverandre og involverer studenter på kryss gjennom fagfellevurdering, vil studentene lære om kortsiktige og langsiktige mål, bruk av konstruktiv kritikk og kontinuerlig forbedring av prosesser og produkter.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesningene vil være en blanding av teori og praktiske aktiviteter. Diskusjoner av for eksempel konsekvenser av design- og implementasjonsvalg, mål og måloppnåelse kan inngå i grupper og plenum.Et langsgående semesterprosjekt med implementering og dokumentasjon gjennomføres som modulbasert mappevurdering (se eksamen). Milepæler knyttet til tema i forelesningene vil fagfellevurderes underveis, mens endelig godkjenning gjøres av faglærer.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> Grunnleggende programmeringsferdigheter i Python (tilsvarende NMBUs INF120).
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="E">ECN210</td>
                                 <td class="course-name">Mikroøkonomi I - Konsument, produsent, marked og velferd</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ecn210" target="_blank">🔗</a></td>
+                            </tr>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Kunnskap:Kan gjøre rede for de mest sentrale modellene i konsument, produsent og markedsteori.Har kunnskap om den grunnleggende teorien for konsumentenes økonomiske valg, og hvordan denne gir opphav til etterspørselsfunksjoner.Har kunnskap om sammenhengen mellom produktivitet og kostnader for produsenter, og hvordan denne gir opphav til tilbudsfunksjoner.Kan redegjøre for forskjellene mellom frikonkurransemarkeder og markeder der produsenten har markedsmaktHar innsikt i velferdsteori og hvordan forskjellige markedsinngrep påvirker velferdenFerdigheter:kan forklare og analysere en nyttemaksimerende konsuments allokering av inntekt mellom ulike anvendelser og ut fra det være i stand til å drøfte hvordan endringer i priser og inntekt vil påvirke etterspørselen etter varer og tjenester.kan forklare og analysere en kostnadsminimerende bedrifts valg av innsatsfaktorkombinasjoner, og ut fra det (a) kunne forklare kostnadsfunksjonen for en slik bedrift og (b) være i stand til å drøfte hvordan endringer i bedriftens produksjon eller i prisene på innsatsfaktorene vil slå ut i bedriftens etterspørsel etter ulike innsatsfaktorer.kan forklare og analysere valg av produksjonsnivå og prissetting under frikonkurranse og i situasjoner der produsenten har markedsmakt (monopol).kan forklare og analysere velferdseffektene av offentlige markedinngrep.Generell kompetanse:kan bruke abstrakte grafiske og enkle matematiske modeller.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Kurset forutsetter følgende sekvens av de ulike læringselementer hver uke i 11 uker: (1) Pensumlesning. (2) Forelesning. (3) Arbeid med øvingsoppgaver/eksamensoppgaver. (4) Hjelp til løsning av øvingsoppgaver (øvingstimer). (5) Løsning av Quiz.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Studentene må levere og få godkjent 6 av 9 øvingsoppgaver. Oppgavene må leveres på Canvas innen fristen og godkjennes av øvingslærer. Godkjent obligatorisk aktivitet fra forrige gang emnet ble gitt, er gyldig ved gjentak av emnet.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> MATH100 Brukerkurs i matematikk/ ECN102 Innføring i matematikk for økonomer eller tilsvarende.
+                                        </div>
+                                    </div>
+                                </td>
                             </tr>
                         </tbody>
                     </table>
@@ -132,110 +351,407 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <tr>
-                                <td class="course-code">FYS110</td>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="F">FYS110</td>
                                 <td class="course-name">Statikk</td>
                                 <td class="course-points">5</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/fys110" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBM120</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Oppnå en forståelse for og lære å bruke grunnprinsippene i statikk, kunne matematisk regne på krefter som virker på enkle konstruksjoner pga belastninger fra ytre pålagte laster, egenvekt av konstruksjonselementer, vind og vann. Forstå og kunne analysere kraftsystemer (dekomponering og sammensetning av krefter, kraftmoment, resultanter, fordelte krefter), konstruksjoner i likevekt (likevektbetingelser), fagverk, bjelker, kabel, friksjon og hydrostatikk. Kunne formulere og løse matematiske modeller av konstruksjoner påvirket av forskjellige typer belastninger så som ytre pålagte laster, egenvekten av konstruksjonselementer, vind og vann. Forstå og kunne analysere forskjellige typer kraftsystemer og konstruksjoner og bruke denne kunnskapen for å vedlikeholde og forbedre teknologien i vårt moderne/industrielle samfunn samt å utvike, designe og vurdere sikkerheten i ny teknologi og produkter.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger som går gjennom sentrale begreper og teorier i statikk med hovedvekt på kraftsystemer, dekomponering og sammensetning av krefter, kraftmoment, resultanter, fordelte krefter, likevekt og likevektbetingelser, fagverk, bjelker,kabel, friksjon og hydrostatikk. På regneøvinger vil studenten løse matematiske øvingsoppgaver på temaer dekket i forelesningene. I oppgaveløsningen kan både analytiske og grafiske løsninger inngå.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Ingen.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> MATH111/MATH121
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBM120</td>
                                 <td class="course-name">Fasthetslære og grunnleggende beregningsteknikk</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">ENGELSK</td>
+                                <td class="course-language language-engelsk">ENGELSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tbm120" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBM200</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Studentene skal etter å ha fullført emnett ha en forståelse for: lineære krefter og momenter inkl. torsjon, spenninger, legemers likevekt (frilagte legemer) og deformasjon, materialegenskaper som fasthet, elastisitet, knekkebegrepet. Studentene skal kunne: beregne statisk moment inkl. å lokalisere en flates tyngdepunkt, treghetsmoment og polart treghetsmoment, motstandsmoment for et tverrsnitt, konstruere skjærkraft- og momentdiagram for bjelker. De skal ha kunnskaper om enhetslastmetoden for beregning av nedbøyning av bjelker og fagverk samt opplagskrefter for statisk ubestemte bjelker, stavkrefter i statisk ubestemte fagverk. Utledning av spenningsformler og anvendelse av disse.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger og øvinger.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Innleveringsoppgaver.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> FYS110
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBM200</td>
                                 <td class="course-name">Materialteknologi</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tbm200" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBA190</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Etter fullført kurs skal studentene kunne:Identifisere og forklare sammenhengen mellom kjemisk sammensetning, bindinger, og strukturell organisering av materialer og dets egenskaper.Demonstrere forståelse av grunnleggende prinsipper innen materialvitenskap, som muliggjør selvstendig fordypning i spesialisert litteratur om sammensetning, struktur, egenskaper, ytelse og anvendelser av et bredt spekter av materialer.Analysere og karakterisere kjemisk sammensetning og struktur av ulike materialer, og vurdere dette i forhold til materialenes egenskaper og potensielle anvendelser.Bruke ulike teknikker for materialkarakterisering for å bestemme materialers egenskaper.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Emnet blir gjennomført med forelesninger (ca. 2 i uken), 2 timers laboratorieoppgaver per uke i deler av kursperioden.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Godkjente laboratorieøvinger og miniprosjekter
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> Kurset forutsetter grunnleggende kunnskap i matematikk og fysikk på universitetsnivå, som kan dekkes med kurs som, FYS101 eller FYS110, FYS102/FYS102A.For studenter fra kjemi og lignende kan andre emner kompensere for disse kursene.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBA190</td>
                                 <td class="course-name">Trehus med bærekraft</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tba190" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBA202</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Kunnskap:Ha kunnskap om de fysiske transportmekanismene som foregår i klimaskallet (varmetransport, fukttransport, luftlekkasjer, strålingsutveksling)Ha innsikt i oppbygning av klimaskall for å oppnå bestandighet mot klimapåkjenninger i nordiske klimaHa kunnskap om termisk inneklima og ventilasjon i boligbyggHa kunnskap om byggeteknikken som benyttes for småhus i NorgeFerdigheter:Kvantifisere fukt- og varmefluks avhengig av oppbygning på ytterkonstruksjonerBeregne varmetap i småhus og boligerKunne tegne og forklare oppbygningen på typiske overganger mellom bygningsdeler (detaljtegninger)Kunne anvende Teknisk forskrift til å fastsette brann- og lydkrav i boligbygg.Generell kompetanse:Kan reflektere over valg av byggematerialer og konstruksjonsløsninger i lys av krav til funksjonalitet, energieffektivitet og bestandighet.Kan forklare sentrale begreper innen bygningsfysikk, med fokus på varme- og fukttransport.Kan drøfte utfordringer ved rehabilitering av småhus ift. byggbarhet, energibesparelser og miljøpåvirkning.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger. Seminar/kollokvie med lærer til stede. Selvstendig arbeid med øvingsoppgaver. Selvstudium.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Øvingsoppgaver og utferd.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBA202</td>
                                 <td class="course-name">Bærekraftig materialbruk</td>
                                 <td class="course-points">5</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tba202" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">ARK210</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Generell kompetanse: Kandidaten skal forstå hvordan materialegenskaper som er viktig i en ingeniørsammenheng, kan relateres til karakteristikkene til materialet.Kunnskaper:Studentene skal få en forståelse for viktige byggematerialers sammensetning, produksjon anvendelser og vedlikeholdsbehov. Dessuten behandling og muligheter ved rehabilitering og resirkulering. Ferdigheter: Kandidaten skal være i stand til å gjøre fornuftige og velbegrunnede materialvalg. Ferdigheter: Kandidaten skal være i stand til å gjøre fornuftige og velbegrunnede materialvalg.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger og øvinger.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Obligatorisk oppmøte i forelesninger og øvinger. Det kreves 80% oppmøte for å få karakter i emnet.Leveranser fra øvinger.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> TBA 190 Husbyggingsteknikk I
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="A">ARK210</td>
                                 <td class="course-name">Arkitektur og bærekraft II</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ark210" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBA210</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Studentene skal ha en grunnleggende kunnskap for fremgangsmåten ved planlegging og utforming av bærekraftige bygninger med enkel kompleksitet, for eksempel enebolig. Etter avsluttet emne skal studentene ha grunnleggende kompetanse om digital samhandling og modellering, kjennskap til krav og prosess i samband med rammesøknad. Grunnleggende kompetanse at foreta analyser, utvikle et romprogram for et enkel komplekst prosjekt samt at omsette dette i et modellert, bærekraftig prosjekt med tilhørende detaljering. Studentene skal være i stand til å fortelle sammenhengen mellom en problemstilling, analyser, ide/konsept og det utarbeidede forslaget. Studenten skal ha grunnleggende ferdighet i modellering, arkitektonisk formidling, muntlig fremføring og presentasjon av prosjektet.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger og obligatoriske øvninger med fokus på studentaktive læringsformer samt veiledninger. Det gis mulighet å delta i evt. studietur.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Obligatoriske innleveringsoppgaver.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> ARK100 Arkitektur og bærekraft I
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBA210</td>
                                 <td class="course-name">Bygningsfysikk med bærekraft</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tba210" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBA222</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Kunnskap:Har kunnskap om prinsipper for å oppnå et energieffektivt næringsbygg med godt inneklima.Ha kunnskap om dagslysforhold og akustikk.Har innsikt i tekniske anlegg, som ventilasjon- og varmesystemer i næringsbygg.Ferdigheter:Kunne analysere og prosjektere energieffektive og fuktsikre konstruksjoner i yrkesbygg.Vurdere hvordan tekniske løsninger på ventilasjonsanlegg og fasade påvirker energibruk og termisk inneklima.Vurdere sammenhengen mellom energiforsyning og tekniske løsninger for oppvarming. Generell kompetanse:Kan kritisk vurdere og foreslå tekniske løsninger som balanserer krav til energieffektivitet, bestandighet og miljøhensyn.Kan kommunisere vurderinger og analyser knyttet til energieffektivitet og komfort.Kan bidra til å utvikle bærekraftige og robuste løsninger i prosjektering av yrkesbygg.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger. Seminar/kollokvie med lærer til stede. Selvstendig arbeid med øvingsoppgaver. Selvstudium.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Øvingsoppgaver og utferd. Øvingsoppgavene skal være innlevert til frister fastlagt i semesterplan og gitt i innleveringsmapper på Canvas. Krav til antall godkjente øvinger oppgis ved semesterstart.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> TBA190 Trehus med bærekraft eller tilsvarende.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBA222</td>
                                 <td class="course-name">Konstruksjonsteknikk stål og tre</td>
                                 <td class="course-points">10 (5)</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tba222" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBA223</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Etter gjennomført emne skal studentene kunne dimensjonere bærende bygningsdeler i stål og tre, samt ha fått en innføring i utforming og dimensjonering av tre- og stålforbindelser. Studentene skal lære å forstå teorien for hvordan stål og tre fungerer i bæreverk. Studentene skal forstå hvordan man benytter reglene i eurokodene til dimensjonering av konstruksjoner slik at disse oppfyller krav til konstruktiv sikkerhet og bruksegenskaper. Studentene skal bli fortrolige med deler av innholdet i:Eurokode 0 NS-EN1990-1-1 Grunnlag for prosjektering av konstruksjoner,Eurokode 3 NS-EN 1993-1-1 Prosjektering av stålkonstruksjoner og NS-EN1993-1-8 Knutepunkter og forbindelser,Eurokode 5 NS-EN1995-1-1 Prosjektering av trekonstruksjoner og kunne benytte disse til dimensjonering av konstruksjoner.Studentene skal forstå betydningen av korrekt dimensjonering og sammenføyning av konstruksjonsdeler av hensyn til sikkerhet, funksjon, pålitelighet, estetikk og økonomi (materialforbruk, tidsforbruk ved bygging, levetid/vedlikehold).
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Læringsmåten er delt mellom forelesning og øvinger. Forelesningene er hovedsakelig videoer med oppgaveløsning i undervisningstimene. Øvingene er en viktig del av læringsmetodikken og gjenspeiler ikke kun forelesningene, men skal i seg selv gi læring. Det er avsatt egen tid til øvingstimer med veiledning. I tillegg må det beregnes en del egeninnsats i faget.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Innlevert og godkjent besvarelse av samtlige øvinger med unntak av 1 valgfri øving.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> TBM120: Fasthetslære og grunnleggende beregningsteknikkFYS110: Statikk
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBA223</td>
                                 <td class="course-name">Konstruksjonsteknikk betong</td>
                                 <td class="course-points">5</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tba223" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBA224</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Etter gjennomført emne skal studentene kunne dimensjonere bærende bygningsdeler i betong. Studentene skal videre ha fått en innføring i dimensjonering av prefabrikkerte betongelementer og spennbetong. Studentene skal lære å forstå teorien for hvordan betong fungerer i bæreverk. Studentene skal forstå hvordan man benytter reglene i Norsk Standard til dimensjonering av konstruksjoner slik at disse oppfyller krav til konstruktiv sikkerhet og bruksegenskaper. Studentene skal bli fortrolige med deler av innholdet i eurokode2 NS-EN1992-1-1 Prosjektering av betongkonstruksjoner og kunne benytte denne til dimensjonering av konstruksjoner. Studentene skal forstå betydningen av korrekt dimensjonering og sammenføyning av konstruksjonsdeler av hensyn til sikkerhet, funksjon, pålitelighet, estetikk og økonomi (materialforbruk, tidsforbruk ved bygging, levetid/vedlikehold).
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Læringsmåten er delt mellom forelesning og øvinger. Forelesningen består av videoer med teori og oppgaveløsninger i klasserom. Øvingene er en viktig del av læringsmetodikken oggjenspeiler ikke kun forelesningene, men skal i seg selv gi læring. Det er avsatt egen tid til øvingstimermed veiledning. I tillegg må det beregnes en del egeninnsats i faget.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Innlevert og godkjent besvarelse av samtlige øvinger med unntak av 1 valgfri øving.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> TBM120: Fasthetslære og grunnleggende beregningsteknikkFYS110: Statikk
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBA224</td>
                                 <td class="course-name">Konstruksjonsteknikk II Bygg</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">ENGELSK</td>
+                                <td class="course-language language-engelsk">ENGELSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tba224" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">ARK220</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Emnet skal gi en forståelse for utformingen av helhetlige bæresystemer for konstruksjoner og hvordan de påvirkes av horisontale og vertikale laster. Studenten skal ha oppnådd tilfredsstillende kompetanse til å prosjektere bæresystemet for et bygg med enkelt bæresystem.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Analyse av statisk ubestemte strukturer gjennomgås. Det blir forelest i forskjellige last typer og last kombinasjoner. Det vil bli lagt vekt på beregning av snø- og vindlaster på bygninger i henhold til Eurokodene og bærekraftig strukturell design. Pensum blir presentert i forelesninger og litteratur lagt ut på Canvas. Etter å ha fått tilstrekkelig kunnskap om prosjektering av bæresystemer til bygninger påvirket av ulike typer laster, får studentene et prosjekt. Prosjektet er å prosjektere en enetasjesbygning plassert i Ås ved hjelp av håndberegninger. Prosjekteringseksempler på stålelementer og forbindelser presenteres. Ulike typer avstiving blir undervist. Grunnprinsipper og anvendelser av forspent betong presenteres. Bruk av Eurokoder.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> TBM120, TBA222, TBA223 (eller TBA220)
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="A">ARK220</td>
                                 <td class="course-name">Arkitektur og bærekraft III</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ark220" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBA270D</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Kurset skal gjøre studentene i stand til å foreta tomteanalyser, utvikle et romprogram for et middels komplekst prosjekt og omsette dette i et tegnet, bærekraftig prosjekt med tilhørende detaljering. Studentene skal være i stand til å fortelle sammenhengen mellom en problemstilling, ide og det utarbeidede forslaget
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger, praktiske øvelser, veiledet prosjektarbeid i grupper og prosjektpresentasjon.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> ARK100ARK110/210
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBA270D</td>
                                 <td class="course-name">Bygningsadministrasjon og prosjektledelse</td>
                                 <td class="course-points">5</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tba270d" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBA331</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Studentene skal ha kunnskaper om gjennomføring av byggesaker, kunne diskutere entreprisestrategi og ha innsyn i generell prosjektteori
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Digitale ferdig innspilte forelesninger, øvinger. Selvstudium. Det er mulig å delta i tilhørende forelesninger til TBA 270, men det blir lagt opp til at man skal klare seg greit uten fysisk oppmøte, og uten å delta til bestemte tidspunkt
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Innleveringsoppgaver.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> Ingen. Kurset vil erfaringsmessig passe for landskapsarkitektstudenter, arkitektstudenter, studier innen eiendomsfag
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBA331</td>
                                 <td class="course-name">Bygningsfysisk simulering</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tba331" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">TBA390</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Høyere grads nivå
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Studentene skal beherske bruk av simuleringsprogramvaren til å vurdere bygningers ytelse. Videre skal studenten kunne komme tiltak til utbedring av bygningen/bygningsdelen som underbygges med resultater fra simuleringer. Forståelse av simuleringsprogrammets begrensninger og slutninger som kan trekkes fra simulerte resultatene står sentralt i faget. Studentene skal beherske rapportskriving som dokumentasjon av analysen/vurderingen av den enkelte casen.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger og prosjektarbeid.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Prosjektoppgaver
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> TBA190TBA210
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="T">TBA390</td>
                                 <td class="course-name">Trekonstruksjonsteknikk</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">ENGELSK</td>
+                                <td class="course-language language-engelsk">ENGELSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/tba390" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">ARK300</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Høyere grads nivå
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Etter at emnet er gjennomført skal studenten kunne beregne og dimensjonere også mer kompliserte byggverk for de lastene som er aktuelle, til et angitt pålitelighetsnivå. Videre skal studenten lære å tilpasse konstruktiv løsning til funksjonelle og estetiske krav og ønsker. Emnet skal gi kunnskaper om konstruksjoner som trenger 2D-elastisitetsteori, og kjennskap til og trening i å bruke FEM-programvare for analyse og dimensjonering av ulike bæresystemer. Videre gis det videregående undervisning i trekonstruksjoner. Kunnskaper og ferdigheter aktiviseres gjennom utstrakt arbeid med øvingsoppgaver under veiledning av lærer. Det gis opplæring og trening i bruk av FEM-programvare for konstruksjoner bygd av stavsystemer (ulike materialer) og for plater av armert betong. Sikkerhetssystemet skal brukes slik at dimensjoneringsresultater og kostnader blir optimalisert fra kundens og/eller samfunnets synsvinkel.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Stoffet presenteres i forelesninger, støttet av kurskompendier og utdelt skriftlig materiale. Deretter aktiviseres kunnskapene gjennom veiledet løsning av et utvalg oppgaver hvor studentene selv må bruke kunnskapene til å finne konstruktiv løsning og dimensjonere den. Noen av øvingsoppgavene utføres som gruppearbeid med etterfølgende presentasjon. En god del tid nyttes til å bli kjent med grunnlaget for, og gi aktuell trening i å løse konstruksjonsoppgaver ved bruk av FEM-programvare. Derved spares tid til tekniske beregninger, slik at det blir tid til å gjøre seg kjent med flere konstruksjonsalternativ, og med den aktuelle, praktiske arbeidssituasjon.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Obligatoriske innleveringsoppgaver
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> TBM120, TBA222, TBA223, TBA224 (eller tilsvarende).
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="A">ARK300</td>
                                 <td class="course-name">Arkitektur og bærekraft IV</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ark300" target="_blank">🔗</a></td>
+                            </tr>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Høyere grads nivå
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Målet er at studenten viser god evne til syntesetenking og kunne takle hovedutfordringen som er å skape gode bygninger og bygningsmiljøer der de ulike aspektene funksjon, estetikk, bærekraft og byggeteknikk er gitt en balansert vurdering i form av tegninger, modell og beskrivelse. Kurset skal gjøre studentene i stand til å utvikle/sette seg inn i et romprogram for et komplekst prosjekt og omsette dette i et prosjektert, bærekraftig prosjekt med tilhørende detaljering. Studentene skal være i stand til å fortelle sammenhengen mellom en problemstilling, ide og det utarbeidede forslaget.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Læringen foregår ved en kombinasjon av forelesninger, feltarbeid, veiledet prosjektarbeid i grupper og prosjektpresentasjon.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> TBA210 Husbyggingsteknikk II. ARK200/220 Arkitektur og bærekraft III.
+                                        </div>
+                                    </div>
+                                </td>
                             </tr>
                         </tbody>
                     </table>
@@ -255,54 +771,189 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <tr>
-                                <td class="course-code">BUS110</td>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="B">BUS110</td>
                                 <td class="course-name">Finansregnskap og regnskapsanalyse</td>
                                 <td class="course-points">5 (10)</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/bus110" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">BUS210</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Kunnskap:Studenten:har kunnskap om grunnleggende prinsipper og regler i finansregnskap, inkludert bokføringsprinsipper, regnskapsstandarder og lovgivning.har forståelse for regnskapets rolle som informasjonskilde for økonomiske beslutninger og rapportering til interessenter.har innsikt i metoder for regnskapsanalyse og hvordan finansielle nøkkeltall brukes til å vurdere en bedrifts økonomiske situasjon. Ferdigheter:Studenten:kan føre enkle regnskap i tråd med gjeldende regelverk og prinsipper for bokføring og periodisering.kan gjennomføre en regnskapsanalyse ved hjelp av finansielle nøkkeltall og vurdere en bedrifts lønnsomhet, likviditet og soliditet.kan tolke og anvende årsregnskap og andre økonomiske rapporter for å fatte informerte økonomiske beslutninger. Generell kompetanse:Studenten:kan reflektere kritisk over regnskapets betydning for økonomisk styring, etisk rapportering og bærekraftige forretningsbeslutninger.kan kommunisere regnskapsmessig informasjon og analyser både skriftlig og muntlig på en strukturert og presis måte.kan anvende sin kunnskap og ferdigheter til å forstå og analysere regnskapsmessige problemstillinger i en praktisk bedriftsøkonomisk kontekst.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Det undervises i campusbaserte plenumsforelesninger. Forelesningene vil ikke bli "streamet". Oppgaveløsing under veiledning av øvingslærere.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Det vil bli gitt minimum seks obligatoriske innleveringsoppgaver, hvorav minst fire må være godkjent for å kunne gjennomføre eksamen. Obligatorisk aktivtet må gjennomføres på nytt ved gjentak av emnet.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="B">BUS210</td>
                                 <td class="course-name">Økonomi- og virksomhetsstyring</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/bus210" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">IND200</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Kunnskap:Kandidaten:har forståelse for økonomistyringens strategiske betydning og dens sentrale rolle i bedriftsøkonomisk styring.har kunnskap om kostnadsteori, kalkulasjonsmetoder (inkludert ABC-kalkyler) og hvordan disse brukes i beslutningsrelevante analyser på kort og lang sikt.har innsikt i ulike metoder for prissetting, inkludert internprising, samt hvordan disse påvirker økonomiske beslutninger.Ferdigheter:Kandidaten:kan anvende kostnadsfordelingsmetoder og budsjetteringsmodeller for økonomisk planlegging, oppfølging og kontroll.kan vurdere og anvende finansielle og ikke-finansielle prestasjonsmål for å analysere virksomhetens effektivitet.kan utvikle og benytte regnearkmodeller for økonomiske beregninger, inkludert finansiell modellering.Generell kompetanse:Kandidaten:kan reflektere kritisk over økonomistyringsverktøy og deres anvendelse i beslutningsprosesser.kan kommunisere økonomistyringsrelaterte problemstillinger både til økonomer og andre interessenter på en faglig og presis måte.kan anvende økonomistyringsprinsipper i praktiske case for å skille mellom vesentlig og mindre viktig informasjon i beslutningssituasjoner.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger, øvinger og tett oppfølging av arbeidskrav. I noen grad case-basert læring.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Det vil bli gitt minimum fem obligatoriske innleveringsoppgaver, hvorav minst fire må være godkjent for å kunne gjennomføre eksamen. Obligatorisk aktivtet må gjennomføres på nytt ved gjentak av emnet.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="I">IND200</td>
                                 <td class="course-name">Praktisk prosjektstyring</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ind200" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">IND210</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Kunnskap:Bred kunnskap om ulike metoder og fremgangsmåte som kan benyttes for å vurdere alternativ prosjekt konsepter (KVU).Bred kunnskap i prosjektledelse: Planlegging, organisering, gjennomføring og oppfølging.Ferdigheter:Kan anvende prosjektstyring /prosjektledelse kunnskap på praktiske og teoretiske problemstillinger og treffe begrunnede valg.Kan bruke relevante prosjektledelse verktøy, teknikker og uttrykksformer.General kompetanse:Kan planlegge og gjennomføre varierte prosjekter, alene og som deltaker i en gruppe
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Emnet baseres på egen og ekstern kunnskap og erfaring innen prosjekt gjennomføring og ledelse. Praktiske eksempler i kombinasjon med teori vil bli vektlagt. Studentgrupper gjennomfører flere case som er knyttet til temaene i forelesningen. Gruppearbeidet benyttes også til praktisk trening på prosjektarbeid hvor evaluering av prosessen er et viktig element.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Deltagelse i casearbeidet er obligatorisk
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="I">IND210</td>
                                 <td class="course-name">Driftsledelse</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ind210" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">IND240</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Studentene skal ha en grunnleggende forståelse og kunnskap om drift av f.eks. offentlig sektor, handel, industri, bygg og anlegg, sykehus, fiskeoppdrett og finans. Når emnet er gjennomført skal studentene kunne styre drifts- operasjoner, analysere, planlegge og optimalisere slike prosesser. Det vil bli vektlagt å gi studentene kunnskap om konkrete verktøy. Det er en klar målsetning av studentene skal få en praktisk innsikt i de tema som gjennomgås i emnet.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Det vil benyttes både ordinære forelesninger og seminar. Studentene skal gjennomføre flere innleveringer gjennom semesteret, samt presentasjon av et tema overfor klassen. Studentene skal foreta en konkret analyse av en bedrift, og presentere i form av en oppgave forslag til forbedringstiltak. Oppgaver gjennomføres som gruppearbeid for å trene på kommunikasjon, samarbeid og lederskap. Studenten skal delta på forelesning hvor personer fra privat og offentlig sektor presenterer ulike tema som er relevant for kurset, som for eksempel fra sykehussektoren, bygg og anlegg, industri, havbruk
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Deltagelse på bedriftsbesøk og fagseminar, samt innlevering av caseoppgaver og øvinger
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> IND230 Kvalitetsstyring og systemkontroll
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="I">IND240</td>
                                 <td class="course-name">Usikkerhetsstyring i prosjekt</td>
                                 <td class="course-points">10 (5)</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ind240" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">IND300</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Videregående emner, nivå II
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Kunnskap:Bred kunnskap om usikkerhetsdimensjonen i prosjekter, herunder beslutninger under usikkerhet.Innsikt i aktuelle metoder og verktøy for usikkerhetsanalyse og -styring; teori og praktisk bruk.Ferdigheter:Kan bruke relevante usikkerhetsanalyse verktøy og teknikkerKan tolke usikkerhetsanalyse resultat og rapporterGeneral kompetanseKan gjennomføre usikkerhetsanalyser av varierte prosjekter alene og som deltaker i en gruppe.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Praktiske eksempler i kombinasjon med teori vil bli vektlagt. Studentgrupper gjennomfører flere case som er knyttet til temaene i forelesningen.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> 2 innleveringer. Alle må være bestått.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> IND200 eller tilsvarende prosjektledelsesfag
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="I">IND300</td>
                                 <td class="course-name">Eksperter i team</td>
                                 <td class="course-points">5</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ind300" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">IND310</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Høyere grads nivå
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Etter at studenten har gjennomført kurset Eksperter i Team har man kunnskap om kommunikasjon og samarbeidsformer som gjør man bedre istand til å arbeide med tverrfaglige problemstillinger og dermed skape mer helhetlige svar. Dette innebærer at: - Studenten kan formidle egen kompetanse i et tverrfaglig samarbeid, samt anvende egen og andres kometanse for å finne den beste helhetlige løsningen for prosjekt - Studenten skal kunne analysere og reflektere over egen og andres rolle og bidrag i prosjektet, og anvende grunnleggende begrep og metoder fra relevante fagområder
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Læringsformen i kurset er erfaringsbasert. Samarbeidskompetanse utvikles gjennom at studentene lærer av de konkrete situasjonene som oppstår i prosjektarbeidet. Felles refleksjon og gjennomgang i gruppen av egne handlingsmønster, væremåte og språk danner grunnlaget for læringen.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Hver student skal gjennomføre en DISK-test i løpet av første kursdag. Hver gruppe skal ha to muntlige presentasjon av oppgaven, samt en evaluering av samarbeidet i gruppa. Hver student skal levere en personlighetslogg.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="I">IND310</td>
                                 <td class="course-name">Driftsoptimalisering</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">ENGELSK, NORSK</td>
+                                <td class="course-language language-mixed">ENGELSK, NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/ind310" target="_blank">🔗</a></td>
+                            </tr>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Høyere grads nivå
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Students should have a good understanding of methods, as well as an understanding of how to write a master's thesis. When the course is completed, students should be able to manage operations, analyze, and optimize processes. Emphasis will be placed on providing students with knowledge of specific tools. There is a clear goal of the students gaining practical insight into the topics covered in the course.After completing the courseOur focus is on approaches to digital decision support. IND310 will look at different contexts from different sectors from the Industry Classification Benchmark (ICB): Health, Financial, Energy, Aquaculture, and others. To make good decisions when working with data, we will first learn approaches to digital operations management through the CRISP-DM methodology.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Both regular lectures and seminars will be used. Students will complete several submissions throughout the semester, as well as a presentation of a topic to the class. Students will conduct a concrete analysis of a case and present suggestions for improvement measures in the form of an assignment. Assignments are carried out as group work to practice communication, collaboration and leadership. Students will attend lectures, where people from the private and public sectors present various topics that are relevant to the course.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Participation in lectures and seminars, submission of preliminary studies for semester papers, preliminary projects for the master's thesis, as well as exercises and presentations.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> IND210, INF100/INF120 or equivalent
+                                        </div>
+                                    </div>
+                                </td>
                             </tr>
                         </tbody>
                     </table>
@@ -322,95 +973,317 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <tr>
-                                <td class="course-code">IMRT100</td>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="I">IMRT100</td>
                                 <td class="course-name">Innføringsemne - fagorientert prosjekt</td>
                                 <td class="course-points">5</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/imrt100" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">INF120</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Studentene skal oppnå kunnskap om hvordan matematiske realfag og teknologi griper inn i fakultetets ulike fagområder, til nytte for egne videre studier. Studente skal få kunnskap om gode studieteknikker, plagiatbestemmelser og rapportfremstilling. Studentene skal oppnå ferdighet i prosjektarbeid og rapportskriving ved, innen eget fagområde, å gjennomføre et fagorientert prosjektarbeid i gruppe.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Felles FORELESNINGER hvor de ulike fagseksjonene presenterer seg og sine utfordringer og fremtidsutsikter. Det gis også forelesninger av ulike gjesteforelesere som gir studentene innsikt i de forskjellige sidene ved det å være student ved NMBU.DEMONSTRASJONER/ØVINGER hvor det blir vist eksempler som utfyller og konkretiserer stoffet fra forelesningene.FAGSPESIFIKT OPPLEGG.Arbeid med PROSJEKTOPPGAVE inkludert presentasjon av resultater og PROSJEKTRAPPORT.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Obligatorisk frammøte og deltakelse på alle aktiviteter (8:15-15:00). Obligatorisk plagieringstest.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="I">INF120</td>
                                 <td class="course-name">Programmering og databehandling</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/inf120" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">FYS101</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Etter å ha fullført emne kan du:selvstendig utvikle programmer av begrenset kompleksitetlese og forstå programmer på tilsvarende kompleksitetsnivåanalysere enklere problemstillinger og implementere algoritmer til deres løsningutvikle programmer for analyse og visualisering av datalokalisere feilfunksjoner i programmerbenytte grunnleggende programmeringsverktøyDu vil ha opparbeidet deg grunnleggende kunnskaper i det høyere programmeringsspråket som brukes i emnet. Du kan vurdere hensynsmessighet av programmer av begrenset kompleksitet.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger: Konseptene bak programmering og programmeringsspråket presenteres. Gjennomgang av analyse og løsning av programmeringsproblemer.Dataøvinger: Du innøver konseptene presentert i forelesningen gjennom enkler programmeringsoppgaver som du løser i data med læringsstøtte.Obligatoriske programmeringsoppgaver: Du lærer deg å analysere problemstillinger selvstendig og å implementere løsninger som programmer gjennom arbeid med programmeringsoppgaver.Selvstudium: Du repeterer materiale fra forelesningene og programmerer på egen hånd.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Studentene må få godkjent obligatoriske oppgaver. Detaljer kunngjøres ved kursstart. Obligatorisk aktivitet må utføres samme år som eksamen tas, dvs tidligere godkjent obligatorisk aktivitet godtas ikke.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="F">FYS101</td>
                                 <td class="course-name">Mekanikk</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/fys101" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">FYS102A</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Forstå og kunne bruke de mekaniske prinsippene som danner grunnlaget for å vedlikeholde og forbedre teknologien i vårt moderne/industrielle samfunn samt grunnprinsippene innen utvikling, design og vurdering av ny teknologi og produkter.Forstå hvordan mekanikk brukes til å modellere naturfenomener og forstå at grunnprinsippene i mekanikk er nødvendige for vurdering av miljøkonsekvenser.Forstå hvordan enkle prinsipper kan brukes til å beskrive kompliserte fenomener i naturen.Forstå og kunne bruke bevaringslovene (bevaring av energi, bevegelsesmengde og spinn), beskrive og beregne bevegelsen av partikler, to-dimensjonale stive legemer og svingende mekaniske systemer, forstå og kunne bruke grunnprinsippene innen fluidmekanikk.Kunne formulere og løse matematiske modeller tilknyttet bevegelse og vekselvirkning mellom mekaniske systemer, fluidmekanikk og bølger.Kunne beskrive ulike bølgefenomener både kvalitativt og kvantitativt. Forstå hvordan felles matematiske prinsipper brukes til å beskrive bølgefenomener og kunne bruke matematikken til å beskrive og regne på alle bølgens egenskaper f.eks. deres amplitude, periode, og energitransport.Kvalitativt og kvantitativt beskrive, forstå og beregne de fysiske lovenes invarians i ikke-akselererte koordinatsystemer. Det innebærer å forstå og kunne beregne virkningen av relativiteten av samtidighet og til tidsintervaller og av fysiske lengder. Kjenne ekvivalensprinsippet og tidsbegrepet i den spesielle relativitetsteorien.Kunne Newtons gravitasjonslov og bruke den til å beskrive og beregne potensiell energi for gjenstander i et tyngdefelt, beskrive satelitters og planetenes bevegelse, forstå og kunne bruke Keplers lover på matematisk form.Som helhet er kursets mål å bidra til at studentene skal forstå hvordan fysikk beskriver naturlige og menneskeskapte systemer og deres oppførsel. Studentene skal lære og forstå slike beskrivelser i et matematisk språk som forenkler og gjør det mulig å forutsi oppførselen til slike systemer. Kurset skal gjøre studentene i stand til å tolke fysiske lover i matematisk språkdrakt. Studentene skal lære å bruke naturlover og formelverk til beregninger og analyser av sammensatte fysiske systemer.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger dekker sentrale begreper og teorier, og gir en solid teoretisk forståelse av emnet. Plenumsgjennomgang fokuserer på sentrale regneoppgaver.Obligatoriske øvingstimer er dedikert til innlevering og diskusjon av ukentlige obligatoriske oppgaver. Kollokvier og ikke-obligatoriske øvingstimer gir mulighet til å arbeide selvstendig med å lese og drøfte teori, samt løse og diskutere kvantitative og begrepsinnøvende oppgaver over temaer som er gått gjennom i forelesningene.I oppgaveløsningen kan både analytiske løsninger og numerisk løsning ved hjelp av Python inngå.I alle undervisnings- og læringsprosesser er studentsamarbeid i tomannskollokvier sentralt.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Ukentlige obligatoriske innleveringer og øvingstimer (fysisk oppmøte).
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> Fysikk 1 fra videregående skole eller FYS100. R2 fra videregående skole og MATH111/MATH121 og MATH112/MATH122 (som tas parallelt).
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="F">FYS102A</td>
                                 <td class="course-name">Fysikk for bioteknologer</td>
                                 <td class="course-points">5</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/fys102a" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">PHI100</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Termofysikk: Oppnå en forståelse for og beherske grunnprinsippene i klassisk makroskopisk termofysikk ved regning.Være kjent med, forstå og kunne beregne viktige parametere for maskiner som produserer eller bruker energi og arbeid.Forstå og kunne bruke termofysikkens lover og grunnleggende termofysiske størrelser. Beskrive, forstå og beregne: Egenskaper til enkle rene stoffer, ulike former for energitransport og energi-forbrukende sykliske prosesser.Kunne formulere, løse og tolke matematiske modeller for energibevaring, energitransport og energiomforming.Forstå termofysikkens prinsipper som bidrar til at energi brukes økonomisk i vårt moderne/industrielle samfunn.Elektromagnetisme: Oppnå en forståelse for og beherske de viktigste grunnprinsippene i klassisk elektromagnetisme.Elektrostatikk og ladning. Elektriske krefter og felt. Elektrisk strøm og kretser. Magnetiske felt og krefter. Elektromagnetisk induksjon. Elektromagnetisk stråling.Studentene skal kunne - analysere og finne løsningen for en beskrevet problemstilling ved å anvende grunnleggende lover og prinsipper - løse regneoppgaver ved å anvende grunnleggende lover og prinsipper - forklare hvordan fenomener i naturen og hverdagslivet kan forklares kvalitativt med bakgrunn i grunnleggende lover og prinsipperStudentene skal forstå hvorfor grunnleggende kunnskaper i fysikk er nødvendige for å kunne forstå og beskrive naturen og for å kunne forstå, bruke og utvikle teknologi. Studentene skal også forstå at fysikk og naturvitenskap er et menneskeskapt redskap vi bruker for å utforske naturen og at det alltid er naturen selv som er "fasit".
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> FORELESNINGER hvor sentrale begrep, teori og eksempler gjennomgås.OPPGAVEGJENNOMGANG i plenum hvor sentrale regneoppgaver gjennomgås.REGNEØVELSER hvor regneoppgaver drøftes og gjennomgås.FRI KOLLOKVERING OG SELVSTUDIUM hvor studenten arbeider selvstendig med å lese og drøfte teori, regne og diskutere oppgaver og løse modelleringsoppgaver.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Obligatoriske innleveringer og obligatoriske regneøvelser.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> FYS101, MATH111/MATH121, MATH112/MATH122
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="P">PHI100</td>
                                 <td class="course-name">Examen philosophicum</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/phi100" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">PHI101</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Examen philosophicum
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> KUNNSKAP:Studentene skal oppnå kunnskap om sentrale sider ved vitenskap og etikk, og om deres historiske bakgrunn og samfunnsmessige betydning. Studiet skal gi bedre forståelse av vitenskapelig begrunnelse, av forholdet mellom vitenskapene innbyrdes og av forholdet mellom vitenskapen, samfunnet og naturen.FERDIGHETER:Studentene skal kunne analysere sentrale ideer og teorier om mennesket, naturen, vitenskapen og samfunnet. Studentene skal kunne bruke generelle analyseverktøy på konkrete forskningsepisoder og moralspørsmål innenfor ulike felt.GENERELL KOMPETANSE:Studentene skal oppnå kompetanse i å argumentere og reflektere kritisk, både generelt og innenfor rammen av deres eget fag. Studentene skal oppnå skjerpet bevissthet i forhold til verdispørsmål knyttet til forskningen og dens anvendelse.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger og øvingskurs gis på campus. I tillegg er det streaming av forelesningene. I øvingskurset tar man utgangspunkt i bl.a. konkrete forskningsepisoder og moralske spørsmål som skal danne et grunnlag for at studenten får en skjerpet kritisk bevissthet. Eksamensoppgavene er utarbeidet i henhold til dette.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="P">PHI101</td>
                                 <td class="course-name">Examen philosophicum - seminarversjon</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/phi101" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">PHI102</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Examen philosophicum
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> KUNNSKAP:Studentene skal oppnå kunnskap om sentrale sider ved vitenskap og etikk, og om deres historiske bakgrunn og samfunnsmessige betydning. Studiet skal gi bedre forståelse av vitenskapelig begrunnelse, av forholdet mellom vitenskapene innbyrdes og av forholdet mellom vitenskapen, samfunnet og naturen.FERDIGHETER:Studentene skal kunne analysere sentrale ideer og teorier om mennesket, naturen, vitenskapen og samfunnet. Studentene skal kunne bruke generelle analyseverktøy på konkrete forskningsepisoder og moralspørsmål innenfor ulike felt.Et viktig siktemål med seminarordningen er å gi studentene tidlig trening i akademiske arbeidsmåter, herunder skrivetrening, trening i bruk av litteratur, trening i presentasjon, og læring gjennom konstruktiv kritikk og diskusjon.GENERELL KOMPETANSE:Studentene skal oppnå kompetanse i å argumentere og reflektere kritisk, både generelt og innenfor rammen av deres eget fag. Studentene skal oppnå skjerpet bevissthet i forhold til verdispørsmål knyttet til forskningen og dens anvendelse.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Forelesninger og seminarer gis på campus. I tillegg er det streaming av forelesningene. I seminarene er det både muntlige og skriftlige aktiviteter. Seminarene ledes av en faglærer, som også gir veiledning. Læringsmålene skal oppnås gjennom at studentene arbeider selvstendig og i grupper med ulike prosjekter, og igjennom fortløpende evaluering.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Obligatorisk tilstedeværelse på seminarer minimum 70 % av samlet undervisningstid. Det er obligatorisk fremmøte de to første gangene. Obligatoriske aktiviteter må gjennomføres på nytt ved gjentak av emnet.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="P">PHI102</td>
                                 <td class="course-name">Examen philosophicum - Engelsk versjon</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">ENGELSK</td>
+                                <td class="course-language language-engelsk">ENGELSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/phi102" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">DAT110</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Examen philosophicum
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> KUNNSKAP:Studentene har bred kunnskap om filosofiske tradisjoner. De kjenner til sentrale tenkere og begreper innen filosofihistorie, etikk og vitenskapsteori. De har fått noen verktøy for kritisk refleksjon over deres egne og andres mest grunnleggende filosofiske antagelser.FERDIGHETER:Studentene skal være i stand til å gjenkjenne diverse filosofiske posisjoner og perspektiver, som empirisme, rasjonalisme, dualisme, reduksjonisme og relativisme. De kan skille mellom noen moralske teorier og å bruke disse til å formulere sine egne moralske argumenter. De forstår hvordan ulike fagtradisjoner kan støtte seg på ulike filosofiske antagelser om vitenskapelig kunnskap og metoder.GENERELL KOMPETANSE:Studentene kan redegjøre for de ulike filosofiske teoriene og begrepene innen filosofihistorien, etikken og vitenskapsteorien. De kan identifisere filosofiske antagelser innen moralsk argumentasjon og vitenskapelige tilnærminger. De kan formulere egne moralske argumenter i tråd med de ulike teoriene. De har kompetanse i å argumentere og reflektere kritisk, også over grunnleggende antagelser innenfor deres eget fagfelt.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Campusbaserte forelesninger uten streaming. Forelesningene er diskusjonsbasert og har som formål å få studentene med i filosofisk refleksjon. Det er satt av tid i undervisningen til arbeid med repetisjons- og refleksjonsoppgaver i mindre grupper. Studentene får trening i etisk argumentasjon, tverrfaglig samarbeid og peer-mentoring. Det legges vekt på å gjenkjenne filosofiske grunnantagelser i faglige perspektiver og spenninger mellom forskningstradisjoner.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="D">DAT110</td>
                                 <td class="course-name">Innføring i dataanalyse og -visualisering</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">ENGELSK, NORSK</td>
+                                <td class="course-language language-mixed">ENGELSK, NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/dat110" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">STAT100</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Ferdigheter og innsikt i grunnleggende teknikker for dataanalyse generert via moderne datafangst. I tillegg vil fokus gies til ferdigheter som er relevant for arbeidslivet som gruppearbeid og presentasjoner. Studenten skal lære om hvilke analysemetoder som passer til1) Eksplorativ dataanalyse (plotting/visualisering og enkle beskrivende statistiske måltall),2) Visualisering,3) Inferens,4) Modellering og prediksjon med kontinuerlige og kategoriske responser (regresjon (enkel og multippel) og klassifikasjon) og validering av prediktive modeller. 5) Innføring i klusteranalyse og glatting av tidsseriedata.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Undervisningen består av forelesninger, og øvinger med og uten datamaskin (med bistand fra øvingslærere og emneansvarlig). Tre obligatoriske innleveringsoppgaver må være godkjent for å kunne ta eksamen i kurset.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Tre obligatoriske innleveringsoppgaver må være godkjent for å kunne ta eksamen i kurset.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> MATH100 eller MATH111/MATH121 Kalkulus 1INF120 Programmering og databehandling
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="S">STAT100</td>
                                 <td class="course-name">Statistikk</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/stat100" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">MATH121</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Nivå:</strong> Grunnleggende emner, nivå I
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> KUNNSKAP: Studentene skal lære de grunnleggende ideene i sannsynlighetsregning og statistikk. De skal bli kjent med forutsetninger for, og bruk av, de vanligste statistiske metodene som brukes for å gjøre slutninger om generelle populasjoner på grunnlag av tilfeldige utvalg fra populasjonen.FERDIGHETER: Studentene skal være i stand til å gjennomføre enkle statistiske analyser. De skal kunne tolke resultatene fra analysene og videreformidle hva som er blitt gjort, resultatene samt svakheter og begrensinger med analysene. De skal forstå viktigheten av å ha gode data (eksempelvis representativitet, uavhengighet) for å kunne trekke nyttige og riktige konklusjoner fra en undersøkelse.GENERELL KOMPETANSE: Studentene skal kunne anvende det de har lært på enkle problemstillinger i sitt studium og senere i yrkeslivet og utføre enkle analyser på egne data. Samtidig skal de kunne stille kritiske spørsmål til statistiske resultater som de genererer eller som blir presentert for dem (eksempelvis i media eller annen forskning) og vurdere holdbarheten av disse resultatene.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> STAT100 har siden 2016 helt eller delvis vært undervist som «omvendt klasserom», med undervisningsfilmer på nett, og samlingsbaserte oppgaveløsninger. Undervisningskreftene brukes da på å assistere studentene mens de jobber aktivt med faget, i stedet for på forelesninger. På denne måten sosialiseres studentene inn i statistikkfagets kultur og egenart, tankegang og resonnementer, kort sagt ekte vitenskapelig tankegang, på et tidlig tidspunkt i studieløpet. Dette er sentral kunnskap, både i et livslangt læringsperspektiv, og sett i lys av UNESCOs nylige anbefalinger til utdanning for en mer bærekraftig fremtid.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Det vil gjennom semesteret være ukentlige nettbaserte flervalgsoppgaver hvorav et gitt antall må være godkjent. På hver ukesoppgave må 50 % av spørsmålene være riktig besvart for at denne skal være godkjent. Eventuelle justeringer av disse kravene blir kunngjort på Canvas i starten av kurset.Studentene må også levere ukentlige skriftlige oppgaver sammen med en gruppe (hvis de velger "kollokvieløp"). Etter søknad er det også mulig å levere skriftlige oppgaver alene (hvis de velger "individuelt løp"). Studenter som har fått godkjent aktivitet i kurset et tidligere semester, er fritatt fra de obligatoriske aktivitetene beskrevet ovenfor. Obligatorisk aktivitet må være godkjent for å kunne ta eksamen.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> MATH100 (eller ECN102) eller MATH111 (kan tas parallelt).Fra disse kursene er følgende forkunnskaper essensielt: Algebraisk notasjon, forståelse for og erfaring med bruk av summetegn, grunnleggende regnearter, logaritmefunksjonen, ligninger og ulikheter, skrive tall på standardform, generell matematisk tankegang.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="M">MATH121</td>
                                 <td class="course-name">Kalkulus</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/math121" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">MATH122</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Studentene skalTilegne seg grunnleggende begreper og resultater fra teorienBeherske standardmetoder for å analysere og operere med funksjoner av en variabelKunne nytte disse kunnskapene og ferdighetene til å løse enkle anvende problemer
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Undervisningen består av forelesninger, plenumsgjennomganger, øvingstimer og selvstudium. Det vil bli gitt en oversikt over anbefalte øvingsoppgaver som studentene kan gjøre.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Midtveiseksamen som må bestås.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> R2 fra vgs eller MATH100. Vi antar at studentene tar INF120 samme semester.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="M">MATH122</td>
                                 <td class="course-name">Kalkulus og lineær algebra</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/math122" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">MATH123</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Studentene skalTilegne seg grunnleggende begreper og resultater fra teorienBeherske standardmetoder i lineær algebra og for å analysere og operere med funksjoner av flere variableKunne nytte disse kunnskapene og ferdighetene til å løse enkle anvendte problemer
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Læringsaktivitetene består av forelesninger, øvingstimer og selvstudium. Det vil bli gitt en oversikt over anbefalte øvingsoppgaver som studentene kan regne på.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Annonseres ved semesterstart.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> MATH121 og INF120
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row expandable" onclick="toggleDetails(this)">
+                                <td class="course-code" data-letter="M">MATH123</td>
                                 <td class="course-name">Lineær algebra og vektoranalyse</td>
                                 <td class="course-points">10</td>
-                                <td class="course-language">NORSK</td>
+                                <td class="course-language language-norsk">NORSK</td>
                                 <td class="course-link"><a href="https://www.nmbu.no/emne/math123" target="_blank">🔗</a></td>
                             </tr>
-                            <tr>
-                                <td class="course-code">Masteroppgave</td>
+                            <tr class="course-details" style="display: none;">
+                                <td colspan="5">
+                                    <div class="details-content">
+                                        <div class="detail-item">
+                                            <strong>Læringsutbytte:</strong> Studentene skalTilegne seg grunnleggende begreper og setninger i teorien.Beherske standardmetoder for systemer av differensiallikninger, utvalgte algebraiske metoder og metoder for vektoranalyse.Kunne nytte disse kunnskapene og ferdighetene til å løse enkle anvendte problemer.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Læringsaktiviteter:</strong> Undervisningen består av forelesninger og regneøvinger.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Obligatorisk aktivitet:</strong> Annonseres ved semesterstart.
+                                        </div>
+                                        <div class="detail-item">
+                                            <strong>Forutsetninger:</strong> MATH121 (eller MATH111), MATH122, INF120 eller INF100.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="course-row " onclick="">
+                                <td class="course-code" data-letter="M">Masteroppgave</td>
                                 <td class="course-name">Masteroppgave</td>
                                 <td class="course-points">30</td>
-                                <td class="course-language">-</td>
+                                <td class="course-language "></td>
                                 <td class="course-link">-</td>
                             </tr>
                         </tbody>
@@ -423,5 +1296,16 @@
             <p><a href="index.html">Tilbake til oversikt</a></p>
         </footer>
     </div>
+
+    <script>
+        function toggleDetails(row) {
+            const detailsRow = row.nextElementSibling;
+            if (detailsRow && detailsRow.classList.contains('course-details')) {
+                const isVisible = detailsRow.style.display !== 'none';
+                detailsRow.style.display = isVisible ? 'none' : 'table-row';
+                row.classList.toggle('expanded', !isVisible);
+            }
+        }
+    </script>
 </body>
 </html>

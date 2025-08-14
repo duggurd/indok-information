@@ -458,6 +458,60 @@ tr:not(:last-child) td:last-child::after {
     background-color: #007aff;
 }
 
+/* Difficulty badge styling */
+.course-difficulty {
+    text-align: center;
+}
+
+.difficulty-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    border: 1px solid transparent;
+    transition: var(--transition-smooth);
+}
+
+.difficulty-lett {
+    background-color: rgba(52, 199, 89, 0.1);
+    color: #1d8348;
+    border-color: rgba(52, 199, 89, 0.2);
+}
+
+.difficulty-moderat {
+    background-color: rgba(255, 193, 7, 0.1);
+    color: #b8860b;
+    border-color: rgba(255, 193, 7, 0.2);
+}
+
+.difficulty-krevende {
+    background-color: rgba(255, 149, 0, 0.1);
+    color: #d68910;
+    border-color: rgba(255, 149, 0, 0.2);
+}
+
+.difficulty-vanskelig {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #c0392b;
+    border-color: rgba(220, 53, 69, 0.2);
+}
+
+.difficulty-svaert-vanskelig {
+    background-color: rgba(138, 43, 226, 0.1);
+    color: #7d3c98;
+    border-color: rgba(138, 43, 226, 0.2);
+}
+
+.difficulty-unknown {
+    background-color: rgba(108, 117, 125, 0.1);
+    color: #6c757d;
+    border-color: rgba(108, 117, 125, 0.2);
+}
+
 /* Link styling */
 .course-link {
     text-align: right;
@@ -514,6 +568,19 @@ tr:not(:last-child) td:last-child::after {
 
 .detail-item:last-child {
     margin-bottom: 0;
+}
+
+.difficulty-details {
+    background-color: rgba(0, 113, 227, 0.05);
+    padding: var(--spacing-sm);
+    border-radius: 6px;
+    border-left: 3px solid var(--primary-color);
+}
+
+.difficulty-details small {
+    color: var(--text-secondary);
+    font-style: italic;
+    font-size: 0.85rem;
 }
 
 /* Footer */

@@ -159,6 +159,7 @@ def create_direction_html(direction_name, courses):
                                 <th>Kode</th>
                                 <th>Emnenavn</th>
                                 <th>Studiepoeng</th>
+                                <th>Vanskelighetsgrad</th>
                                 <th>Språk</th>
                                 <th>Link</th>
                             </tr>
@@ -191,6 +192,16 @@ def create_direction_html(direction_name, courses):
                             'language-engelsk' if 'ENGELSK' in language and 'NORSK' not in language else \
                             'language-mixed' if language and language != '-' else ''
             
+            # Difficulty estimation
+            difficulty_estimation = course.get('difficulty_estimation', {})
+            if difficulty_estimation:
+                difficulty_level = difficulty_estimation.get('level_norwegian', 'Ukjent')
+                difficulty_score = difficulty_estimation.get('score', 0)
+                difficulty_class = f"difficulty-{difficulty_level.lower().replace(' ', '-').replace('æ', 'ae').replace('ø', 'o').replace('å', 'a')}"
+                difficulty_display = f'<span class="difficulty-badge {difficulty_class}" title="Score: {difficulty_score}/15 - Dette er et estimat">{difficulty_level}</span>'
+            else:
+                difficulty_display = '<span class="difficulty-badge difficulty-unknown">Ikke vurdert</span>'
+            
             # Link styling
             link_cell = f'<a href="{course_url}" target="_blank">🔗</a>' if course_url else '-'
             
@@ -211,6 +222,7 @@ def create_direction_html(direction_name, courses):
                                 <td class="course-code" data-letter="{first_letter}">{code}</td>
                                 <td class="course-name">{name}</td>
                                 <td class="course-points">{points_display}</td>
+                                <td class="course-difficulty">{difficulty_display}</td>
                                 <td class="course-language {language_class}">{language}</td>
                                 <td class="course-link">{link_cell}</td>
                             </tr>
@@ -219,7 +231,7 @@ def create_direction_html(direction_name, courses):
             # Add detailed row if we have information
             if has_details:
                 html_content += f"""                            <tr class="course-details" style="display: none;">
-                                <td colspan="5">
+                                <td colspan="6">
                                     <div class="details-content">
 """
                 if subject_level:
@@ -245,6 +257,18 @@ def create_direction_html(direction_name, courses):
                 if prerequisites:
                     html_content += f"""                                        <div class="detail-item">
                                             <strong>Forutsetninger:</strong> {prerequisites}
+                                        </div>
+"""
+                
+                # Add difficulty estimation details if available
+                if difficulty_estimation:
+                    factors = difficulty_estimation.get('factors', [])
+                    disclaimer = difficulty_estimation.get('disclaimer', {}).get('norwegian', '')
+                    if factors:
+                        factors_text = ', '.join(factors[:4])  # Show first 4 factors
+                        html_content += f"""                                        <div class="detail-item difficulty-details">
+                                            <strong>Vanskelighetsgrad detaljer:</strong> {factors_text}
+                                            <br><small><em>{disclaimer}</em></small>
                                         </div>
 """
                 
@@ -743,6 +767,60 @@ tr:not(:last-child) td:last-child::after {
     background-color: #007aff;
 }
 
+/* Difficulty badge styling */
+.course-difficulty {
+    text-align: center;
+}
+
+.difficulty-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    border: 1px solid transparent;
+    transition: var(--transition-smooth);
+}
+
+.difficulty-lett {
+    background-color: rgba(52, 199, 89, 0.1);
+    color: #1d8348;
+    border-color: rgba(52, 199, 89, 0.2);
+}
+
+.difficulty-moderat {
+    background-color: rgba(255, 193, 7, 0.1);
+    color: #b8860b;
+    border-color: rgba(255, 193, 7, 0.2);
+}
+
+.difficulty-krevende {
+    background-color: rgba(255, 149, 0, 0.1);
+    color: #d68910;
+    border-color: rgba(255, 149, 0, 0.2);
+}
+
+.difficulty-vanskelig {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #c0392b;
+    border-color: rgba(220, 53, 69, 0.2);
+}
+
+.difficulty-svaert-vanskelig {
+    background-color: rgba(138, 43, 226, 0.1);
+    color: #7d3c98;
+    border-color: rgba(138, 43, 226, 0.2);
+}
+
+.difficulty-unknown {
+    background-color: rgba(108, 117, 125, 0.1);
+    color: #6c757d;
+    border-color: rgba(108, 117, 125, 0.2);
+}
+
 /* Link styling */
 .course-link {
     text-align: right;
@@ -799,6 +877,19 @@ tr:not(:last-child) td:last-child::after {
 
 .detail-item:last-child {
     margin-bottom: 0;
+}
+
+.difficulty-details {
+    background-color: rgba(0, 113, 227, 0.05);
+    padding: var(--spacing-sm);
+    border-radius: 6px;
+    border-left: 3px solid var(--primary-color);
+}
+
+.difficulty-details small {
+    color: var(--text-secondary);
+    font-style: italic;
+    font-size: 0.85rem;
 }
 
 /* Footer */
@@ -1010,13 +1101,19 @@ def main():
     if not os.path.exists(output_dir):
         os.makedirs(output_dir)
     
-    # Read the JSON data
+    # Read the JSON data (try enhanced version first)
     try:
-        with open('courses_data.json', 'r', encoding='utf-8') as f:
+        with open('courses_data_with_difficulty.json', 'r', encoding='utf-8') as f:
             data = json.load(f)
+        print("Using enhanced course data with difficulty estimates...")
     except FileNotFoundError:
-        print("Error: courses_data.json not found. Please run enhanced_course_fetcher.py first.")
-        return
+        try:
+            with open('courses_data.json', 'r', encoding='utf-8') as f:
+                data = json.load(f)
+            print("Using standard course data (no difficulty estimates)...")
+        except FileNotFoundError:
+            print("Error: No course data found. Please run enhanced_course_fetcher.py first.")
+            return
     
     # Group by direction
     directions = defaultdict(list)

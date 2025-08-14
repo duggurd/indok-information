@@ -1,0 +1,138 @@
+{
+    "IMRT100": {
+        "title": "Innf\u00f8ringsemne - fagorientert prosjekt",
+        "url": "https://www.nmbu.no/"
+    },
+    "INF120": {
+        "title": "Programmering og databehandling",
+        "url": "https://www.nmbu.no/"
+    },
+    "FYS101": {
+        "title": "Mekanikk",
+        "url": "https://www.nmbu.no/"
+    },
+    "FYS102A": {
+        "title": "Fysikk for bioteknologer",
+        "url": "https://www.nmbu.no/"
+    },
+    "PHI100/PHI101/PHI102": {
+        "title": "Examen philosophicum",
+        "url": "https://www.nmbu.no/"
+    },
+    "DAT110": {
+        "title": "Innf\u00f8ring i dataanalyse og -visualisering",
+        "url": "https://www.nmbu.no/"
+    },
+    "MATH121": {
+        "title": "Kalkulus",
+        "url": "https://www.nmbu.no/"
+    },
+    "MATH122": {
+        "title": "Kalkulus og line\u00e6r algebra",
+        "url": "https://www.nmbu.no/"
+    },
+    "MATH123": {
+        "title": "Line\u00e6r algebra og vektoranalyse",
+        "url": "https://www.nmbu.no/"
+    },
+    "INF131": {
+        "title": "Datahandtering og logikk",
+        "url": "https://www.nmbu.no/"
+    },
+    "INF201": {
+        "title": "Videreg\u00e5ende programmering",
+        "url": "https://www.nmbu.no/"
+    },
+    "INF221": {
+        "title": "Informatikk for datavitere",
+        "url": "https://www.nmbu.no/"
+    },
+    "INF230": {
+        "title": "Datah\u00e5ndtering og -analyse",
+        "url": "https://www.nmbu.no/"
+    },
+    "INF240": {
+        "title": "Datasikkerhet",
+        "url": "https://www.nmbu.no/"
+    },
+    "DAT200": {
+        "title": "Anvendt maskinl\u00e6ring",
+        "url": "https://www.nmbu.no/"
+    },
+    "DAT300": {
+        "title": "Anvendt dypl\u00e6ring",
+        "url": "https://www.nmbu.no/"
+    },
+    "STAT351": {
+        "title": "Statistisk teori",
+        "url": "https://www.nmbu.no/"
+    },
+    "MLA310": {
+        "title": "Matrisemetoder for Dataanalyse og Maskinl\u00e6ring",
+        "url": "https://www.nmbu.no/"
+    },
+    "MATH285": {
+        "title": "Optimering",
+        "url": "https://www.nmbu.no/"
+    },
+    "MLA210": {
+        "title": "Maskinl\u00e6ring med eksempler fra teknologi og finans",
+        "url": "https://www.nmbu.no/"
+    },
+    "INF250": {
+        "title": "Bildeanalyse",
+        "url": "https://www.nmbu.no/"
+    },
+    "MATH250": {
+        "title": "Partielle differensiallikninger og modeller",
+        "url": "https://www.nmbu.no/"
+    },
+    "STAT340": {
+        "title": "Anvendte metoder i statistikk ",
+        "url": "https://www.nmbu.no/"
+    },
+    "DAT320": {
+        "title": "Analyse av sekvensielle data og tidsseriedata",
+        "url": "https://www.nmbu.no/"
+    },
+    "BUS110": {
+        "title": "Finansregnskap og regnskapsanalyse",
+        "url": "https://www.nmbu.no/"
+    },
+    "BUS210": {
+        "title": "\u00d8konomi- og virksomhetsstyring",
+        "url": "https://www.nmbu.no/"
+    },
+    "IND200": {
+        "title": "Praktisk prosjektstyring",
+        "url": "https://www.nmbu.no/"
+    },
+    "IND210": {
+        "title": "Driftsledelse",
+        "url": "https://www.nmbu.no/"
+    },
+    "IND240": {
+        "title": "Usikkerhetsstyring i prosjekt",
+        "url": "https://www.nmbu.no/"
+    },
+    "IND300": {
+        "title": "Eksperter i team",
+        "url": "https://www.nmbu.no/"
+    },
+    "IND220": {
+        "title": "Innovasjonsbedrift",
+        "url": "https://www.nmbu.no/"
+    },
+    "IND250": {
+        "title": "Produksjonslogistikk og distribusjon",
+        "url": "https://www.nmbu.no/"
+    },
+    "BUS220": {
+        "title": "Finansiering og investering",
+        "url": "https://www.nmbu.no/"
+    },
+    "ECN210": {
+        "title": "Mikro\u00f8konomi I - Konsument, produsent, marked og velferd",
+        "url": "https://www.nmbu.no/"
+    }
+}

@@ -64,6 +64,62 @@ def create_index_html(directions):
     
     return html_content
 
+def get_direction_description(direction_name):
+    """Get a description for each direction based on curriculum analysis"""
+    descriptions = {
+        "BYGGETEKNIKK": """
+        <div class="direction-description">
+            <p>Byggeteknikk kombinerer tradisjonell bygningsteknologi med moderne bærekraftsprinsipper. 
+            Studieretningen fokuserer på materialteknologi, bygningsfysikk, konstruksjonsteknikk og 
+            energieffektive løsninger. Studentene lærer å prosjektere og analysere konstruksjoner i 
+            betong, tre og stål, samt utvikle bærekraftige byggeløsninger som balanserer tekniske krav 
+            med miljøhensyn og økonomi.</p>
+        </div>
+        """,
+        
+        "DATAVITENSKAP": """
+        <div class="direction-description">
+            <p>Datavitenskap integrerer avansert programmering, statistikk og maskinlæring med 
+            industriell anvendelse. Studieretningen gir dyp kompetanse innen dataanalyse, 
+            visualisering og algoritmeutvikling. Studentene lærer å utvikle intelligente systemer, 
+            analysere store datamengder og implementere databaserte løsninger for komplekse 
+            industrielle utfordringer.</p>
+        </div>
+        """,
+        
+        "ENERGIFYSIKK": """
+        <div class="direction-description">
+            <p>Energifysikk fokuserer på fornybare energisystemer, termodynamikk og energikonvertering. 
+            Studieretningen kombinerer teoretisk fysikk med praktiske energiløsninger, inkludert 
+            solenergi, vindkraft og energilagring. Studentene utvikler kompetanse innen energianalyse, 
+            optimalisering av energisystemer og utvikling av bærekraftige energiteknologier for 
+            fremtidens energibehov.</p>
+        </div>
+        """,
+        
+        "INNOVASJON OG PRODUKTUTVIKLING": """
+        <div class="direction-description">
+            <p>Innovasjon og produktutvikling fokuserer på kreative prosesser, designtenkning og 
+            kommersialisering av teknologiske løsninger. Studieretningen kombinerer teknisk design 
+            med forretningsutvikling og markedsforståelse. Studentene lærer å lede innovasjonsprosesser, 
+            utvikle nye produkter og tjenester, samt implementere bærekraftige forretningsmodeller 
+            i teknologiintensive bransjer.</p>
+        </div>
+        """,
+        
+        "MASKINDESIGN OG DRIFTSTEKNOLOGI": """
+        <div class="direction-description">
+            <p>Maskindesign og driftsteknologi kombinerer mekanisk konstruksjon med moderne 
+            produksjons- og driftsteknologi. Studieretningen fokuserer på design av maskiner, 
+            automatisering, vedlikeholdsteknikk og optimalisering av produksjonssystemer. 
+            Studentene lærer å utvikle effektive produksjonsløsninger, implementere Industry 4.0 
+            teknologier og sikre pålitelig drift av komplekse tekniske systemer.</p>
+        </div>
+        """
+    }
+    
+    return descriptions.get(direction_name, "")
+
 def create_direction_html(direction_name, courses):
     """Create HTML page for a specific direction"""
     # Group courses by category
@@ -86,6 +142,7 @@ def create_direction_html(direction_name, courses):
                 <a href="index.html" class="back-link">Tilbake til oversikt</a>
             </nav>
             <h1>{direction_name}</h1>
+            {get_direction_description(direction_name)}
         </header>
         
         <main>
@@ -318,6 +375,25 @@ header a:hover {
     text-align: left;
 }
 
+.direction-description {
+    margin: var(--spacing-md) auto var(--spacing-lg);
+    max-width: 800px;
+    background-color: rgba(0, 113, 227, 0.03);
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--border-radius);
+    border-left: 4px solid var(--primary-color);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.direction-description p {
+    color: var(--text-primary);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    text-align: left;
+    margin: 0;
+    font-weight: 400;
+}
+
 nav {
     margin-bottom: var(--spacing-md);
     display: flex;
@@ -454,17 +530,17 @@ nav {
 
 /* Table styles */
 .courses-table {
-    overflow-x: auto;
+    overflow: hidden;
     border-radius: var(--border-radius);
-    background-color: var(--background-white);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    background-color: transparent;
+    margin-bottom: var(--spacing-md);
 }
 
 table {
     width: 100%;
     border-collapse: separate;
     border-spacing: 0;
-    margin-bottom: var(--spacing-md);
+    background-color: transparent;
 }
 
 thead {
@@ -474,61 +550,81 @@ thead {
 }
 
 th {
-    background-color: var(--background-white);
+    background-color: rgba(245, 245, 247, 0.8);
+    backdrop-filter: blur(10px);
     color: var(--text-secondary);
-    padding: var(--spacing-sm) var(--spacing-md);
+    padding: var(--spacing-md) var(--spacing-lg);
     text-align: left;
-    font-weight: 500;
-    font-size: 0.9rem;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
-    letter-spacing: 0.02em;
+    font-weight: 600;
+    font-size: 0.75rem;
+    border: none;
+    letter-spacing: 0.05em;
     text-transform: uppercase;
+    position: relative;
 }
 
-th:first-child {
-    padding-left: var(--spacing-lg);
-    border-top-left-radius: var(--border-radius);
+th::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: var(--spacing-lg);
+    right: var(--spacing-lg);
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.1), transparent);
 }
 
-th:last-child {
-    padding-right: var(--spacing-lg);
-    border-top-right-radius: var(--border-radius);
+th:first-child::after {
+    left: var(--spacing-lg);
+}
+
+th:last-child::after {
+    right: var(--spacing-lg);
 }
 
 td {
-    padding: var(--spacing-md);
-    border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+    padding: var(--spacing-lg);
+    border: none;
     transition: var(--transition-smooth);
     vertical-align: middle;
-}
-
-td:first-child {
-    padding-left: var(--spacing-lg);
-}
-
-td:last-child {
-    padding-right: var(--spacing-lg);
+    background-color: transparent;
 }
 
 tr {
     transition: var(--transition-smooth);
-    height: 72px;
+    background-color: transparent;
+    border-radius: var(--border-radius);
 }
 
-tr:last-child td {
-    border-bottom: none;
+tr:not(:last-child) td {
+    position: relative;
 }
 
-tr:last-child td:first-child {
-    border-bottom-left-radius: var(--border-radius);
+tr:not(:last-child) td::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: var(--spacing-lg);
+    right: var(--spacing-lg);
+    height: 1px;
+    background: rgba(0, 0, 0, 0.05);
 }
 
-tr:last-child td:last-child {
-    border-bottom-right-radius: var(--border-radius);
+tr:not(:last-child) td:first-child::after {
+    left: var(--spacing-lg);
+}
+
+tr:not(:last-child) td:last-child::after {
+    right: var(--spacing-lg);
+}
+
+.course-row {
+    background-color: transparent;
 }
 
 .course-row:hover {
-    background-color: rgba(0, 0, 0, 0.02);
+    background-color: rgba(0, 113, 227, 0.03);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
 
 .course-row.expandable {
@@ -536,16 +632,19 @@ tr:last-child td:last-child {
 }
 
 .course-row.expandable:hover {
-    background-color: rgba(0, 113, 227, 0.05);
+    background-color: rgba(0, 113, 227, 0.06);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 113, 227, 0.1);
 }
 
 .course-row.expanded {
     background-color: rgba(0, 113, 227, 0.08);
+    box-shadow: 0 2px 8px rgba(0, 113, 227, 0.15);
 }
 
 /* Course code column with avatar styling */
 .course-code {
-    font-family: 'SF Mono', 'Menlo', 'Monaco', 'Courier New', monospace;
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Icons', 'Helvetica Neue', Helvetica, Arial, sans-serif;
     font-weight: 600;
     color: var(--text-primary);
     letter-spacing: -0.02em;
@@ -559,16 +658,23 @@ tr:last-child td:last-child {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 40px;
-    height: 40px;
-    background-color: #f0f0f0;
-    border-radius: 50%;
-    background-size: cover;
-    background-position: center;
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, rgba(0, 113, 227, 0.1), rgba(0, 113, 227, 0.05));
+    border: 1px solid rgba(0, 113, 227, 0.15);
+    border-radius: 8px;
     flex-shrink: 0;
-    font-weight: 500;
-    color: #666;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--primary-color);
     font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Icons', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    transition: var(--transition-smooth);
+}
+
+.course-row:hover .course-code::before {
+    background: linear-gradient(135deg, rgba(0, 113, 227, 0.15), rgba(0, 113, 227, 0.08));
+    border-color: rgba(0, 113, 227, 0.25);
+    transform: scale(1.05);
 }
 
 /* Course name styling */
@@ -588,26 +694,29 @@ tr:last-child td:last-child {
 .course-language {
     display: inline-flex;
     align-items: center;
-    padding: 4px 12px;
-    border-radius: 20px;
-    font-size: 0.85rem;
-    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 16px;
+    font-size: 0.8rem;
+    font-weight: 600;
     position: relative;
+    border: 1px solid transparent;
+    transition: var(--transition-smooth);
 }
 
 .course-language::before {
     content: "";
     display: inline-block;
-    width: 8px;
-    height: 8px;
+    width: 6px;
+    height: 6px;
     border-radius: 50%;
-    margin-right: 8px;
+    margin-right: 6px;
 }
 
 /* Language-specific styling */
 .language-norsk {
-    background-color: rgba(52, 199, 89, 0.1);
-    color: #34c759;
+    background-color: rgba(52, 199, 89, 0.08);
+    color: #1d8348;
+    border-color: rgba(52, 199, 89, 0.2);
 }
 
 .language-norsk::before {
@@ -615,8 +724,9 @@ tr:last-child td:last-child {
 }
 
 .language-engelsk {
-    background-color: rgba(255, 149, 0, 0.1);
-    color: #ff9500;
+    background-color: rgba(255, 149, 0, 0.08);
+    color: #b8860b;
+    border-color: rgba(255, 149, 0, 0.2);
 }
 
 .language-engelsk::before {
@@ -624,8 +734,9 @@ tr:last-child td:last-child {
 }
 
 .language-mixed {
-    background-color: rgba(0, 122, 255, 0.1);
-    color: #007aff;
+    background-color: rgba(0, 122, 255, 0.08);
+    color: #0056b3;
+    border-color: rgba(0, 122, 255, 0.2);
 }
 
 .language-mixed::before {
@@ -642,18 +753,23 @@ tr:last-child td:last-child {
     align-items: center;
     justify-content: center;
     text-decoration: none;
-    width: 24px;
-    height: 24px;
-    border-radius: 50%;
-    background-color: rgba(0, 0, 0, 0.03);
-    color: #ccc;
-    font-size: 18px;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background-color: rgba(0, 113, 227, 0.05);
+    border: 1px solid rgba(0, 113, 227, 0.1);
+    color: var(--primary-color);
+    font-size: 14px;
     transition: var(--transition-smooth);
+    opacity: 0.7;
 }
 
 .course-link a:hover {
-    background-color: rgba(0, 0, 0, 0.06);
-    color: #999;
+    background-color: rgba(0, 113, 227, 0.1);
+    border-color: rgba(0, 113, 227, 0.2);
+    opacity: 1;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0, 113, 227, 0.15);
 }
 
 /* Course details styling */
@@ -704,6 +820,133 @@ footer a:hover {
     text-decoration: underline;
 }
 
+/* Error page styles */
+.error-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--spacing-xl) var(--spacing-md);
+    background-color: var(--background-white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--card-shadow);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.error-icon {
+    margin-bottom: var(--spacing-lg);
+}
+
+.error-icon svg {
+    width: 120px;
+    height: 120px;
+}
+
+.error-message {
+    margin-bottom: var(--spacing-xl);
+}
+
+.error-message h2 {
+    color: var(--text-primary);
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-sm);
+    letter-spacing: -0.02em;
+}
+
+.error-message p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    max-width: 400px;
+}
+
+.error-actions {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.primary-button, .secondary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: var(--transition-smooth);
+    min-width: 140px;
+}
+
+.primary-button {
+    background-color: var(--primary-color);
+    color: white;
+    border: 2px solid var(--primary-color);
+}
+
+.primary-button:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 113, 227, 0.3);
+}
+
+.secondary-button {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+
+.secondary-button:hover {
+    background-color: var(--primary-color);
+    color: white;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 113, 227, 0.2);
+}
+
+.error-suggestions {
+    text-align: left;
+    background-color: var(--background-light);
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    border-left: 4px solid var(--primary-color);
+    width: 100%;
+    max-width: 500px;
+}
+
+.error-suggestions h3 {
+    color: var(--text-primary);
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-sm);
+}
+
+.error-suggestions ul {
+    margin: 0;
+    padding-left: var(--spacing-md);
+}
+
+.error-suggestions li {
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-xs);
+    line-height: 1.5;
+}
+
+.error-suggestions a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.error-suggestions a:hover {
+    text-decoration: underline;
+}
+
 /* Responsive design */
 @media (max-width: 768px) {
     :root {
@@ -734,6 +977,29 @@ footer a:hover {
     
     th, td {
         padding: var(--spacing-xs);
+    }
+    
+    .error-content {
+        padding: var(--spacing-md);
+    }
+    
+    .error-icon svg {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .error-message h2 {
+        font-size: 1.5rem;
+    }
+    
+    .error-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .primary-button, .secondary-button {
+        width: 100%;
+        max-width: 200px;
     }
 }"""
     return css

@@ -13,14 +13,17 @@ def create_index_html(directions):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NMBU Studieretninger</title>
+    <title>INDØK studieretninger | NMBU</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="container">
         <header>
-            <h1>NMBU Studieretninger</h1>
-            <p>Velg en studieretning for å se emner og detaljer</p>
+            <h1>INDØK studieretninger</h1>
+            <p>Studieretninger innen <a href="https://www.nmbu.no/studier/master-5-aar/industriell-okonomi" target="_blank">Industriell Økonomi</a> masterprogrammet ved NMBU</p>
+            <div class="program-description">
+                <p>Sivilingeniørutdanningen i Industriell økonomi ved NMBU kombinerer teknologisk kompetanse med økonomisk og administrativ innsikt. Programmet gir studentene en solid forståelse av både teknologiske og økonomiske aspekter, noe som forbereder dem for lederroller i et bredt spekter av industrier. Gjennom en tverrfaglig tilnærming utvikler studentene evnen til å løse komplekse problemer og ta strategiske beslutninger i teknologidrevne organisasjoner.</p>
+            </div>
         </header>
         
         <main>
@@ -30,10 +33,12 @@ def create_index_html(directions):
     for direction in sorted(directions.keys()):
         course_count = len(directions[direction])
         filename = safe_filename(direction)
-        html += f"""                <div class="direction-card">
-                    <h2><a href="{filename}.html">{direction}</a></h2>
-                    <p>{course_count} emner</p>
-                </div>
+        html += f"""                <a href="{filename}.html" class="direction-card-link">
+                    <div class="direction-card">
+                        <h2>{direction}</h2>
+                        <p>{course_count} emner</p>
+                    </div>
+                </a>
 """
     
     html += """            </div>
@@ -60,14 +65,14 @@ def create_direction_html(direction_name, courses):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{direction_name} - NMBU</title>
+    <title>{direction_name} | INDØK studieretninger | NMBU</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="container">
         <header>
             <nav>
-                <a href="index.html" class="back-link">← Tilbake til oversikt</a>
+                <a href="index.html" class="back-link">Tilbake til oversikt</a>
             </nav>
             <h1>{direction_name}</h1>
         </header>
@@ -115,13 +120,22 @@ def create_direction_html(direction_name, courses):
                 'ERROR': 'status-error'
             }.get(status, 'status-unknown')
             
-            link_cell = f'<a href="{url}" target="_blank">🔗</a>' if url else '-'
+            # Language styling
+            language_class = 'language-norsk' if 'NORSK' in language and 'ENGELSK' not in language else \
+                            'language-engelsk' if 'ENGELSK' in language and 'NORSK' not in language else \
+                            'language-mixed' if language else ''
+            
+            # Link styling
+            link_cell = f'<a href="{url}" target="_blank">×</a>' if url else '-'
+            
+            # Generate avatar-like first letter for course code
+            first_letter = code[0] if code else "?"
             
             html += f"""                            <tr>
-                                <td class="course-code">{code}</td>
+                                <td class="course-code" data-letter="{first_letter}">{code}</td>
                                 <td class="course-name">{name}</td>
                                 <td class="course-points">{points_display}</td>
-                                <td class="course-language">{language}</td>
+                                <td class="course-language {language_class}">{language}</td>
                                 <td class="course-link">{link_cell}</td>
                             </tr>
 """
@@ -152,204 +166,450 @@ def create_css():
     box-sizing: border-box;
 }
 
+:root {
+    --primary-color: #0071e3;
+    --primary-light: #47a9ff;
+    --primary-dark: #0058b0;
+    --text-primary: #1d1d1f;
+    --text-secondary: #6e6e73;
+    --background-light: #f5f5f7;
+    --background-white: #ffffff;
+    --card-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    --transition-smooth: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+    --border-radius: 12px;
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2rem;
+    --spacing-xl: 3rem;
+}
+
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    line-height: 1.6;
-    color: #333;
-    background-color: #f5f5f5;
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Icons', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    color: var(--text-primary);
+    background-color: var(--background-light);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
 .container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 20px;
-    background-color: white;
-    min-height: 100vh;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    padding: var(--spacing-lg) var(--spacing-md);
 }
 
 /* Header styles */
 header {
     text-align: center;
-    margin-bottom: 2rem;
-    padding-bottom: 1rem;
-    border-bottom: 2px solid #eee;
+    margin-bottom: var(--spacing-xl);
+    padding-bottom: var(--spacing-md);
+    position: relative;
 }
 
 header h1 {
-    color: #2c5530;
-    margin-bottom: 0.5rem;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-xs);
     font-size: 2.5rem;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+}
+
+header p {
+    color: var(--text-secondary);
+    font-size: 1.25rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+header a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition-smooth);
+    border-bottom: 1px solid rgba(0, 113, 227, 0.3);
+    padding-bottom: 2px;
+}
+
+header a:hover {
+    border-bottom-color: var(--primary-color);
+}
+
+.program-description {
+    margin: var(--spacing-md) auto;
+    max-width: 800px;
+    background-color: rgba(0, 113, 227, 0.05);
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    border-left: 4px solid var(--primary-color);
+}
+
+.program-description p {
+    color: var(--text-primary);
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: left;
 }
 
 nav {
-    margin-bottom: 1rem;
+    margin-bottom: var(--spacing-md);
+    display: flex;
+    justify-content: flex-start;
 }
 
 .back-link {
-    color: #2c5530;
+    display: inline-flex;
+    align-items: center;
+    color: var(--primary-color);
     text-decoration: none;
     font-weight: 500;
-    padding: 0.5rem 1rem;
-    border: 1px solid #2c5530;
-    border-radius: 4px;
-    transition: all 0.3s ease;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--border-radius);
+    transition: var(--transition-smooth);
+    background-color: rgba(0, 113, 227, 0.1);
 }
 
 .back-link:hover {
-    background-color: #2c5530;
-    color: white;
+    background-color: rgba(0, 113, 227, 0.2);
+}
+
+.back-link::before {
+    content: "←";
+    margin-right: 0.5rem;
+    font-size: 1.1em;
 }
 
 /* Direction grid */
 .directions-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
-    margin-top: 2rem;
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+}
+
+.direction-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition: var(--transition-smooth);
+}
+
+.direction-card-link:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.4);
+    border-radius: var(--border-radius);
 }
 
 .direction-card {
-    background: linear-gradient(135deg, #2c5530, #4a7c59);
-    color: white;
-    padding: 2rem;
-    border-radius: 8px;
+    background: var(--background-white);
+    color: var(--text-primary);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius);
     text-align: center;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: var(--transition-smooth);
+    box-shadow: var(--card-shadow);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+    cursor: pointer;
 }
 
-.direction-card:hover {
+.direction-card::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--primary-color);
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.direction-card-link:hover .direction-card {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.direction-card-link:hover .direction-card::after {
+    transform: scaleX(1);
 }
 
 .direction-card h2 {
-    margin-bottom: 1rem;
+    margin-bottom: var(--spacing-sm);
+    position: relative;
+    z-index: 1;
+    color: var(--text-primary);
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    transition: var(--transition-smooth);
 }
 
-.direction-card a {
-    color: white;
-    text-decoration: none;
-    font-size: 1.5rem;
-    font-weight: bold;
+.direction-card-link:hover .direction-card h2 {
+    color: var(--primary-color);
 }
 
 .direction-card p {
-    opacity: 0.9;
+    color: var(--text-secondary);
     font-size: 1.1rem;
+    position: relative;
+    z-index: 1;
 }
 
 /* Course sections */
 .category-section {
-    margin-bottom: 3rem;
+    margin-bottom: var(--spacing-xl);
+    background-color: var(--background-white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--card-shadow);
+    padding: var(--spacing-lg);
+    transition: var(--transition-smooth);
+}
+
+.category-section:hover {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
 }
 
 .category-section h2 {
-    color: #2c5530;
-    margin-bottom: 1rem;
-    padding-bottom: 0.5rem;
-    border-bottom: 1px solid #eee;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-md);
+    padding-bottom: var(--spacing-xs);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    font-weight: 600;
+    letter-spacing: -0.02em;
 }
 
 /* Table styles */
 .courses-table {
     overflow-x: auto;
+    border-radius: var(--border-radius);
+    background-color: var(--background-white);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
 
 table {
     width: 100%;
-    border-collapse: collapse;
-    margin-bottom: 2rem;
-    background: white;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-bottom: var(--spacing-md);
+}
+
+thead {
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 th {
-    background-color: #2c5530;
-    color: white;
-    padding: 1rem 0.75rem;
+    background-color: var(--background-white);
+    color: var(--text-secondary);
+    padding: var(--spacing-sm) var(--spacing-md);
     text-align: left;
-    font-weight: 600;
+    font-weight: 500;
+    font-size: 0.9rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+
+th:first-child {
+    padding-left: var(--spacing-lg);
+    border-top-left-radius: var(--border-radius);
+}
+
+th:last-child {
+    padding-right: var(--spacing-lg);
+    border-top-right-radius: var(--border-radius);
 }
 
 td {
-    padding: 0.75rem;
-    border-bottom: 1px solid #eee;
+    padding: var(--spacing-md);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+    transition: var(--transition-smooth);
+    vertical-align: middle;
+}
+
+td:first-child {
+    padding-left: var(--spacing-lg);
+}
+
+td:last-child {
+    padding-right: var(--spacing-lg);
+}
+
+tr {
+    transition: var(--transition-smooth);
+    height: 72px;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:last-child td:first-child {
+    border-bottom-left-radius: var(--border-radius);
+}
+
+tr:last-child td:last-child {
+    border-bottom-right-radius: var(--border-radius);
 }
 
 tr:hover {
-    background-color: #f8f9fa;
+    background-color: rgba(0, 0, 0, 0.02);
 }
 
+/* Course code column with avatar styling */
 .course-code {
-    font-family: 'Courier New', monospace;
-    font-weight: bold;
-    color: #2c5530;
+    font-family: 'SF Mono', 'Menlo', 'Monaco', 'Courier New', monospace;
+    font-weight: 600;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
 }
 
+.course-code::before {
+    content: attr(data-letter);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #f0f0f0;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    flex-shrink: 0;
+    font-weight: 500;
+    color: #666;
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Icons', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* Course name styling */
 .course-name {
-    max-width: 300px;
+    font-weight: 500;
+    color: var(--text-primary);
 }
 
+/* Course points styling */
 .course-points {
     text-align: center;
     font-weight: 600;
+    color: var(--text-primary);
 }
 
+/* Language styling */
 .course-language {
-    font-size: 0.9rem;
+    position: relative;
 }
 
+/* Status pills */
+.course-language {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    position: relative;
+}
+
+.course-language::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+/* Language-specific styling */
+.language-norsk {
+    background-color: rgba(52, 199, 89, 0.1);
+    color: #34c759;
+}
+
+.language-norsk::before {
+    background-color: #34c759;
+}
+
+.language-engelsk {
+    background-color: rgba(255, 149, 0, 0.1);
+    color: #ff9500;
+}
+
+.language-engelsk::before {
+    background-color: #ff9500;
+}
+
+.language-mixed {
+    background-color: rgba(0, 122, 255, 0.1);
+    color: #007aff;
+}
+
+.language-mixed::before {
+    background-color: #007aff;
+}
+
+/* Link styling */
 .course-link {
-    text-align: center;
+    text-align: right;
 }
 
 .course-link a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     text-decoration: none;
-    font-size: 1.2rem;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.03);
+    color: #ccc;
+    font-size: 18px;
+    transition: var(--transition-smooth);
 }
 
-/* Status indicators */
-.status-success {
-    color: #28a745;
-    font-weight: 600;
-}
-
-.status-warning {
-    color: #ffc107;
-    font-weight: 600;
-}
-
-.status-info {
-    color: #17a2b8;
-    font-weight: 600;
-}
-
-.status-error {
-    color: #dc3545;
-    font-weight: 600;
+.course-link a:hover {
+    background-color: rgba(0, 0, 0, 0.06);
+    color: #999;
 }
 
 /* Footer */
 footer {
     text-align: center;
-    margin-top: 3rem;
-    padding-top: 2rem;
-    border-top: 1px solid #eee;
-    color: #666;
+    margin-top: var(--spacing-xl);
+    padding-top: var(--spacing-lg);
+    color: var(--text-secondary);
 }
 
 footer a {
-    color: #2c5530;
+    color: var(--primary-color);
     text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition-smooth);
+}
+
+footer a:hover {
+    text-decoration: underline;
 }
 
 /* Responsive design */
 @media (max-width: 768px) {
+    :root {
+        --spacing-lg: 1.5rem;
+        --spacing-xl: 2rem;
+    }
+    
     .container {
-        padding: 1rem;
+        padding: var(--spacing-sm);
     }
     
     header h1 {
@@ -358,7 +618,11 @@ footer a {
     
     .directions-grid {
         grid-template-columns: 1fr;
-        gap: 1rem;
+        gap: var(--spacing-md);
+    }
+    
+    .category-section {
+        padding: var(--spacing-md);
     }
     
     table {
@@ -366,14 +630,9 @@ footer a {
     }
     
     th, td {
-        padding: 0.5rem 0.25rem;
+        padding: var(--spacing-xs);
     }
-    
-    .course-name {
-        max-width: 200px;
-    }
-}
-"""
+}"""
     return css
 
 def main():

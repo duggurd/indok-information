@@ -1101,19 +1101,15 @@ def main():
     if not os.path.exists(output_dir):
         os.makedirs(output_dir)
     
-    # Read the JSON data (try enhanced version first)
+    # Read the enhanced course data
     try:
         with open('courses_data_with_difficulty.json', 'r', encoding='utf-8') as f:
             data = json.load(f)
         print("Using enhanced course data with difficulty estimates...")
     except FileNotFoundError:
-        try:
-            with open('courses_data.json', 'r', encoding='utf-8') as f:
-                data = json.load(f)
-            print("Using standard course data (no difficulty estimates)...")
-        except FileNotFoundError:
-            print("Error: No course data found. Please run enhanced_course_fetcher.py first.")
-            return
+        print("Error: courses_data_with_difficulty.json not found.")
+        print("Please run 'python enhanced_course_fetcher.py' first to generate the course data.")
+        return
     
     # Group by direction
     directions = defaultdict(list)

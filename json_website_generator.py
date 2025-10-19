@@ -59,6 +59,7 @@ def create_index_html(directions):
             <p>Generert fra NMBU API data med detaljert emneinformasjon</p>
         </footer>
     </div>
+    <script src="mobile-enhancements.js"></script>
 </body>
 </html>"""
     
@@ -300,6 +301,7 @@ def create_direction_html(direction_name, courses):
             }
         }
     </script>
+    <script src="mobile-enhancements.js"></script>
 </body>
 </html>"""
     
